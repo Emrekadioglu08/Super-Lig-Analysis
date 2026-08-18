@@ -1,0 +1,780 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Süper Lig Takım & Oyuncu Uygunluk Analizi</title>
+<style>
+  :root {
+    --gs-red: #a2001d;
+    --gs-red-bright: #e30026;
+    --gs-yellow: #ffb300;
+    --bg: #0b0d12;
+    --bg-2: #12141c;
+    --card-bg: #1a1d24;
+    --card-bg-hover: #23262f;
+    --text: #eceef2;
+    --text-dim: #9aa0ab;
+    --border: #2a2e37;
+    --accent: #7c5cff;
+    --accent-2: #00d4b8;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    background:
+      radial-gradient(circle at 15% 0%, rgba(124, 92, 255, 0.16), transparent 45%),
+      radial-gradient(circle at 85% 10%, rgba(0, 212, 184, 0.12), transparent 40%),
+      var(--bg);
+    color: var(--text);
+    padding: 28px 24px 60px;
+  }
+
+  /* ---------- HERO / AI BANNER ---------- */
+  .hero {
+    max-width: 980px;
+    margin: 0 auto 32px;
+    padding: 28px 30px;
+    border-radius: 18px;
+    background: linear-gradient(135deg, rgba(124,92,255,0.22), rgba(0,212,184,0.14));
+    border: 1px solid rgba(124, 92, 255, 0.35);
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: "";
+    position: absolute;
+    top: -60%;
+    right: -10%;
+    width: 320px;
+    height: 320px;
+    background: radial-gradient(circle, rgba(124,92,255,0.35), transparent 70%);
+    filter: blur(10px);
+  }
+  .hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: rgba(124, 92, 255, 0.2);
+    border: 1px solid var(--accent);
+    color: #cfc4ff;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    padding: 5px 12px;
+    border-radius: 999px;
+    margin-bottom: 14px;
+  }
+  .hero h1 {
+    font-size: 30px;
+    margin: 0 0 10px;
+    line-height: 1.2;
+    background: linear-gradient(90deg, #fff, #cfc4ff 60%, var(--accent-2));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .hero p {
+    font-size: 14.5px;
+    color: var(--text-dim);
+    max-width: 680px;
+    line-height: 1.6;
+    margin: 0;
+  }
+  .hero p b { color: var(--text); }
+  .hero .model-tags {
+    margin-top: 16px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .model-tag {
+    font-size: 12px;
+    background: var(--bg-2);
+    border: 1px solid var(--border);
+    color: var(--text-dim);
+    padding: 5px 10px;
+    border-radius: 8px;
+  }
+  .model-tag b { color: var(--accent-2); }
+
+  .subtitle {
+    max-width: 980px;
+    margin: 0 auto 22px;
+    color: var(--text-dim);
+    font-size: 13.5px;
+  }
+
+  .page-wrap { max-width: 980px; margin: 0 auto; }
+
+  /* ---------- TEAM GRID ---------- */
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    gap: 14px;
+    margin-bottom: 30px;
+  }
+  .team-card {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 18px 14px;
+    text-align: center;
+    cursor: pointer;
+    transition: background 0.18s, transform 0.15s, border-color 0.18s, box-shadow 0.2s;
+    font-size: 14.5px;
+    font-weight: 600;
+    position: relative;
+  }
+  .team-card:hover {
+    background: var(--card-bg-hover);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.35);
+  }
+  .team-card.active {
+    border-color: var(--gs-yellow);
+    box-shadow: 0 0 0 1px var(--gs-yellow);
+  }
+  .team-card .count {
+    display: block;
+    font-weight: 400;
+    color: var(--text-dim);
+    font-size: 11px;
+    margin-top: 5px;
+  }
+
+  .team-card.is-gs {
+    border: 2px solid var(--gs-red-bright);
+    background: linear-gradient(160deg, rgba(227,0,38,0.22), rgba(255,179,0,0.08) 70%);
+    box-shadow: 0 0 0 1px rgba(227,0,38,0.35), 0 0 24px rgba(227,0,38,0.25);
+    animation: gs-pulse 2.8s ease-in-out infinite;
+  }
+  .team-card.is-gs:hover {
+    transform: translateY(-4px) scale(1.02);
+    box-shadow: 0 0 0 1px rgba(227,0,38,0.5), 0 0 32px rgba(227,0,38,0.4);
+  }
+  .team-card.is-gs.active {
+    border-color: var(--gs-yellow);
+  }
+  @keyframes gs-pulse {
+    0%, 100% { box-shadow: 0 0 0 1px rgba(227,0,38,0.35), 0 0 18px rgba(227,0,38,0.2); }
+    50% { box-shadow: 0 0 0 1px rgba(227,0,38,0.55), 0 0 30px rgba(227,0,38,0.4); }
+  }
+  .ai-chip {
+    display: inline-block;
+    font-size: 9.5px;
+    font-weight: 800;
+    letter-spacing: 0.04em;
+    background: var(--gs-red-bright);
+    color: #fff;
+    padding: 3px 7px;
+    border-radius: 6px;
+    margin-bottom: 6px;
+    text-transform: uppercase;
+  }
+
+  /* ---------- DETAIL PANEL ---------- */
+  #detail {
+    display: none;
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 24px;
+  }
+  #detail.visible { display: block; animation: fade-in 0.25s ease; }
+  @keyframes fade-in {
+    from { opacity: 0; transform: translateY(6px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  #detail h2 {
+    margin: 0 0 10px;
+    font-size: 21px;
+  }
+  #detail .style-box {
+    background: #14161b;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 14px 16px;
+    font-size: 13px;
+    color: var(--text-dim);
+    line-height: 1.55;
+    margin-bottom: 20px;
+  }
+  #detail .style-box.gs {
+    color: #f0e6e8;
+    border-color: var(--gs-red-bright);
+    background: linear-gradient(160deg, rgba(227,0,38,0.08), transparent);
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+  }
+  th, td {
+    padding: 9px 10px;
+    text-align: left;
+    border-bottom: 1px solid var(--border);
+  }
+  th {
+    color: var(--text-dim);
+    font-weight: 600;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  tr:hover td { background: #20232b; }
+  .score-badge {
+    display: inline-block;
+    min-width: 26px;
+    text-align: center;
+    padding: 2px 6px;
+    border-radius: 6px;
+    font-weight: 700;
+    font-size: 12px;
+  }
+  .score-high { background: #1e4620; color: #7ee08a; }
+  .score-mid { background: #4a3a14; color: #f0c869; }
+  .score-low { background: #4a1c1c; color: #f08a8a; }
+  .score-none { background: #2a2e37; color: var(--text-dim); }
+  .reason-row td {
+    color: var(--text-dim);
+    font-size: 12px;
+    padding-top: 0;
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  /* ---------- GALATASARAY LIVE-MODEL PANEL ---------- */
+  #gs-live {
+    display: none;
+    margin-top: 26px;
+    border-top: 2px solid var(--gs-red-bright);
+    padding-top: 20px;
+  }
+  #gs-live.visible { display: block; }
+  #gs-live h3 {
+    margin: 0 0 4px;
+    font-size: 17px;
+    color: var(--gs-yellow);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  #gs-live .hint {
+    color: var(--text-dim);
+    font-size: 12.5px;
+    margin-bottom: 16px;
+    line-height: 1.5;
+  }
+
+  .search-wrap { position: relative; margin-bottom: 8px; }
+  #gs-player-search {
+    width: 100%;
+    background: #14161b;
+    border: 1.5px solid var(--border);
+    border-radius: 10px;
+    color: var(--text);
+    padding: 14px 16px;
+    font-size: 15px;
+    transition: border-color 0.15s, box-shadow 0.15s;
+  }
+  #gs-player-search:focus {
+    outline: none;
+    border-color: var(--gs-red-bright);
+    box-shadow: 0 0 0 3px rgba(227,0,38,0.15);
+  }
+  .search-icon {
+    position: absolute;
+    right: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--text-dim);
+    font-size: 14px;
+    pointer-events: none;
+  }
+
+  #gs-endpoint-row {
+    margin-top: 10px;
+    margin-bottom: 16px;
+  }
+  #gs-endpoint-row summary {
+    cursor: pointer;
+    color: var(--text-dim);
+    font-size: 12px;
+    user-select: none;
+  }
+  #gs-endpoint {
+    width: 100%;
+    margin-top: 8px;
+    background: #14161b;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    color: var(--text);
+    padding: 8px 10px;
+    font-size: 12.5px;
+  }
+
+  /* loading */
+  #gs-loading {
+    display: none;
+    align-items: center;
+    gap: 10px;
+    color: var(--gs-yellow);
+    font-size: 14px;
+    font-weight: 600;
+    padding: 16px 4px;
+  }
+  #gs-loading.visible { display: flex; }
+  .spinner {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    border: 3px solid rgba(255, 179, 0, 0.25);
+    border-top-color: var(--gs-yellow);
+    animation: spin 0.8s linear infinite;
+  }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  .thinking-dots span {
+    animation: blink 1.4s infinite;
+    animation-fill-mode: both;
+  }
+  .thinking-dots span:nth-child(2) { animation-delay: 0.2s; }
+  .thinking-dots span:nth-child(3) { animation-delay: 0.4s; }
+  @keyframes blink { 0%, 80%, 100% { opacity: 0.2; } 40% { opacity: 1; } }
+
+  /* result card */
+  #gs-result-card {
+    display: none;
+    background: linear-gradient(160deg, #171920, #14161b);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 20px;
+    margin-top: 4px;
+  }
+  #gs-result-card.visible { display: block; animation: fade-in 0.3s ease; }
+  #gs-result-card.err { border-color: #f08a8a; }
+  #gs-result-card.warn { border-color: var(--gs-yellow); }
+  .result-warn { color: var(--gs-yellow); font-weight: 600; }
+  .result-head {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 14px;
+  }
+  .result-score {
+    font-size: 40px;
+    font-weight: 800;
+    line-height: 1;
+    padding: 10px 18px;
+    border-radius: 12px;
+    min-width: 84px;
+    text-align: center;
+  }
+  .result-score small {
+    display: block;
+    font-size: 11px;
+    font-weight: 600;
+    opacity: 0.75;
+    margin-top: 2px;
+  }
+  .result-score.score-high { background: rgba(30,70,32,0.6); color: #7ee08a; }
+  .result-score.score-mid { background: rgba(74,58,20,0.6); color: #f0c869; }
+  .result-score.score-low { background: rgba(74,28,28,0.6); color: #f08a8a; }
+  .result-score.score-none { background: #2a2e37; color: var(--text-dim); }
+  .result-player {
+    font-size: 17px;
+    font-weight: 700;
+  }
+  .result-player .stats {
+    display: block;
+    font-size: 12.5px;
+    font-weight: 400;
+    color: var(--text-dim);
+    margin-top: 4px;
+  }
+  .result-reason {
+    font-size: 14px;
+    line-height: 1.65;
+    color: #e3e5ea;
+    border-top: 1px solid var(--border);
+    padding-top: 14px;
+  }
+  .result-error {
+    color: #f08a8a;
+    font-size: 13px;
+    line-height: 1.6;
+    white-space: pre-wrap;
+  }
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="hero-badge">✨ AI Destekli Scout Sistemi</div>
+  <h1>Süper Lig Takım & Oyuncu Uygunluk Analizi</h1>
+  <p>
+    Bu sistem, <b>Süper Lig 2024 sezonu verisiyle özel olarak eğitilmiş bir
+    yapay zeka modeli</b> kullanıyor — pozisyon uygunluğu ve Galatasaray'ın
+    oyun stiline uyum, gerçek sezon istatistikleri üzerinden model
+    tarafından değerlendiriliyor.
+  </p>
+  <div class="model-tags">
+    <span class="model-tag">Model: <b>Llama 3.2 3B</b></span>
+    <span class="model-tag">Yöntem: <b>LoRA fine-tuning</b></span>
+    <span class="model-tag">Eğitim verisi: <b>714+ scout örneği</b></span>
+    <span class="model-tag">Servis: <b>Gradio (canlı çıkarım)</b></span>
+  </div>
+</div>
+
+<div class="page-wrap">
+  <div class="subtitle">
+    Bir takıma tıkla: takım oyun stilini ve o takımdaki Galatasaray-uygunluk
+    skoruna göre en iyi 10 oyuncuyu gör. <b style="color:var(--gs-yellow)">Galatasaray</b>
+    kartında ayrıca fine-tune modelle canlı, gerçek zamanlı oyuncu analizi yapabilirsin.
+  </div>
+
+  <div class="grid" id="team-grid"></div>
+
+  <div id="detail">
+    <h2 id="detail-team-name"></h2>
+    <div class="style-box" id="detail-style"></div>
+    <table>
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Oyuncu</th>
+          <th>Pozisyon</th>
+          <th>Dk</th>
+          <th>Gol</th>
+          <th>Asist</th>
+          <th>Dribbling</th>
+          <th>Pas İsabeti</th>
+          <th>Kart</th>
+          <th>Uygunluk</th>
+        </tr>
+      </thead>
+      <tbody id="detail-tbody"></tbody>
+    </table>
+
+    <div id="gs-live">
+      <h3>🤖 Canlı AI Analizi — Galatasaray Uygunluğu</h3>
+      <div class="hint">
+        Süper Lig'deki (veya herhangi bir takımdaki) bir oyuncunun adını yaz;
+        seçtiğin anda oyuncunun gerçek istatistikleri otomatik çekilip
+        fine-tune edilmiş modele gönderilir ve canlı sonuç burada görünür.
+      </div>
+
+      <div class="search-wrap">
+        <input type="text" id="gs-player-search" list="player-datalist"
+          placeholder="Oyuncu adı yaz (örn: Osimhen, Icardi, Sallai...)" autocomplete="off">
+        <datalist id="player-datalist"></datalist>
+        <span class="search-icon">🔎</span>
+      </div>
+
+      <details id="gs-endpoint-row">
+        <summary>Gradio endpoint ayarları (gerekmedikçe değiştirme)</summary>
+        <input type="text" id="gs-endpoint" value="https://c17f5afc9e7720d479.gradio.live">
+      </details>
+
+      <div id="gs-loading">
+        <div class="spinner"></div>
+        <span>AI düşünüyor<span class="thinking-dots"><span>.</span><span>.</span><span>.</span></span></span>
+      </div>
+
+      <div id="gs-result-card">
+        <div class="result-head">
+          <div class="result-score score-none" id="result-score">
+            ?<small>/10</small>
+          </div>
+          <div class="result-player">
+            <span id="result-name">—</span>
+            <span class="stats" id="result-stats"></span>
+          </div>
+        </div>
+        <div class="result-reason" id="result-reason"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+let TEAM_DATA = {};
+let ALL_PLAYERS = [];
+let PLAYER_LOOKUP = new Map(); // label -> player object
+
+async function loadData() {
+  const [teamRes, playersRes] = await Promise.all([
+    fetch("team_top10.json"),
+    fetch("all_players_deduped.json"),
+  ]);
+  TEAM_DATA = await teamRes.json();
+  ALL_PLAYERS = await playersRes.json();
+
+  buildPlayerLookup();
+  renderGrid();
+}
+
+function buildPlayerLookup() {
+  const nameCounts = {};
+  ALL_PLAYERS.forEach(p => {
+    nameCounts[p.name] = (nameCounts[p.name] || 0) + 1;
+  });
+
+  const datalist = document.getElementById("player-datalist");
+  datalist.innerHTML = "";
+
+  ALL_PLAYERS
+    .filter(p => p.position !== "Goalkeeper")
+    .sort((a, b) => a.name.localeCompare(b.name, "tr"))
+    .forEach(p => {
+      const label = nameCounts[p.name] > 1 ? `${p.name} (${p.team})` : p.name;
+      PLAYER_LOOKUP.set(label, p);
+
+      const opt = document.createElement("option");
+      opt.value = label;
+      datalist.appendChild(opt);
+    });
+}
+
+function renderGrid() {
+  const grid = document.getElementById("team-grid");
+  grid.innerHTML = "";
+  const teamNames = Object.keys(TEAM_DATA).sort((a, b) => a.localeCompare(b, "tr"));
+
+  teamNames.forEach(team => {
+    const isGs = team === "Galatasaray";
+    const card = document.createElement("div");
+    card.className = "team-card" + (isGs ? " is-gs" : "");
+    card.dataset.team = team;
+    const info = TEAM_DATA[team];
+    card.innerHTML = `
+      ${isGs ? '<span class="ai-chip">⚡ Özel AI Modeli</span><br>' : ""}
+      ${team}<span class="count">${info.player_count} oyuncu</span>
+    `;
+    card.addEventListener("click", () => selectTeam(team));
+    grid.appendChild(card);
+  });
+}
+
+function scoreClass(score) {
+  if (score === null || score === undefined) return "score-none";
+  if (score >= 7) return "score-high";
+  if (score >= 4) return "score-mid";
+  return "score-low";
+}
+
+function fmtDribble(p) {
+  if (p.dribbles_attempts) {
+    const pct = Math.round((p.dribbles_success / p.dribbles_attempts) * 100);
+    return `${p.dribbles_success}/${p.dribbles_attempts} (%${pct})`;
+  }
+  return "-";
+}
+
+function fmtPass(p) {
+  return p.pass_accuracy !== null && p.pass_accuracy !== undefined
+    ? `%${p.pass_accuracy}` : "veri yok";
+}
+
+function selectTeam(team) {
+  document.querySelectorAll(".team-card").forEach(c => {
+    c.classList.toggle("active", c.dataset.team === team);
+  });
+
+  const info = TEAM_DATA[team];
+  const detail = document.getElementById("detail");
+  detail.classList.add("visible");
+
+  document.getElementById("detail-team-name").textContent =
+    `${team} — Top 10 (Galatasaray uygunluk skoruna göre)`;
+
+  const styleBox = document.getElementById("detail-style");
+  if (team === "Galatasaray") {
+    styleBox.className = "style-box gs";
+    styleBox.textContent = info.style;
+  } else {
+    styleBox.className = "style-box";
+    styleBox.textContent = info.style_note;
+  }
+
+  const tbody = document.getElementById("detail-tbody");
+  tbody.innerHTML = "";
+  info.top10.forEach((p, i) => {
+    const row = document.createElement("tr");
+    const cards = `${p.yellow_cards ?? 0}🟨${p.red_cards ? " " + p.red_cards + "🟥" : ""}`;
+    const score = p.fit_score;
+    row.innerHTML = `
+      <td>${i + 1}</td>
+      <td>${p.name}</td>
+      <td>${p.position ?? "-"}</td>
+      <td>${p.minutes_played ?? "-"}</td>
+      <td>${p.goals ?? 0}</td>
+      <td>${p.assists ?? 0}</td>
+      <td>${fmtDribble(p)}</td>
+      <td>${fmtPass(p)}</td>
+      <td>${cards}</td>
+      <td><span class="score-badge ${scoreClass(score)}">${score ?? "?"}</span></td>
+    `;
+    tbody.appendChild(row);
+
+    const reasonRow = document.createElement("tr");
+    reasonRow.className = "reason-row";
+    const td = document.createElement("td");
+    td.colSpan = 10;
+    td.textContent = p.fit_reason;
+    reasonRow.appendChild(td);
+    tbody.appendChild(reasonRow);
+  });
+
+  const gsLive = document.getElementById("gs-live");
+  gsLive.classList.toggle("visible", team === "Galatasaray");
+  if (team === "Galatasaray") {
+    resetGsResult();
+    document.getElementById("gs-player-search").value = "";
+  }
+
+  detail.scrollIntoView({ behavior: "smooth", block: "start" });
+}
+
+function resetGsResult() {
+  document.getElementById("gs-result-card").classList.remove("visible", "err");
+  document.getElementById("gs-loading").classList.remove("visible");
+}
+
+function playerStatSummary(p) {
+  const dribble = p.dribbles_attempts ? `${p.dribbles_success}/${p.dribbles_attempts} dribbling` : "dribbling verisi yok";
+  const pass = p.pass_accuracy !== null && p.pass_accuracy !== undefined ? `%${p.pass_accuracy} pas isabeti` : "pas isabeti verisi yok";
+  return `${p.team} · ${p.position} · ${p.minutes_played ?? 0} dk, ${p.goals ?? 0} gol, ${p.assists ?? 0} asist, ${dribble}, ${pass}, ${p.yellow_cards ?? 0} sarı kart`;
+}
+
+function buildPrompt(p) {
+  const dribble = p.dribbles_attempts ? `${p.dribbles_success}/${p.dribbles_attempts} dribbling` : "dribbling verisi yok";
+  const pass = p.pass_accuracy !== null && p.pass_accuracy !== undefined ? `%${p.pass_accuracy} pas isabeti` : "pas isabeti verisi yok";
+  return `${p.name} - ${p.position} - ${p.minutes_played ?? 0} dk, ${p.goals ?? 0} gol, ${p.assists ?? 0} asist, ${pass}, ${dribble}, ${p.yellow_cards ?? 0} sarı kart. Bu oyuncu Galatasaray'ın oyun stiline uygun mu?`;
+}
+
+const MIN_MINUTES_FOR_ANALYSIS = 300;
+
+async function runAnalysis(player) {
+  const endpoint = document.getElementById("gs-endpoint").value.trim();
+  const resultCard = document.getElementById("gs-result-card");
+  const loading = document.getElementById("gs-loading");
+
+  resultCard.classList.remove("visible", "err", "warn");
+  loading.classList.remove("visible");
+
+  document.getElementById("result-name").textContent = player.name;
+  document.getElementById("result-stats").textContent = playerStatSummary(player);
+
+  const minutes = player.minutes_played ?? 0;
+  if (minutes < MIN_MINUTES_FOR_ANALYSIS) {
+    showInsufficientData(minutes);
+    return;
+  }
+
+  loading.classList.add("visible");
+
+  if (!endpoint) {
+    loading.classList.remove("visible");
+    showError("Gradio endpoint tanımlı değil.");
+    return;
+  }
+
+  const prompt = buildPrompt(player);
+
+  try {
+    // Bu Gradio uygulaması queue tabanlı çağrı API'sini kullanıyor:
+    // önce POST ile bir event_id alınır, sonra aynı event_id ile SSE
+    // stream açılıp "complete" event'i beklenir. api_name Colab'daki
+    // fonksiyonun adı olan "analiz_yap" — /gradio_api/config üzerinden
+    // doğrulandı, bu akışa dokunulmadı.
+    const base = endpoint.replace(/\/$/, "");
+    const apiName = "analiz_yap";
+
+    const postResp = await fetch(`${base}/gradio_api/call/${apiName}`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ data: [prompt] }),
+    });
+    if (!postResp.ok) throw new Error(`POST HTTP ${postResp.status}`);
+
+    const { event_id } = await postResp.json();
+    if (!event_id) throw new Error("event_id alınamadı");
+
+    const streamResp = await fetch(`${base}/gradio_api/call/${apiName}/${event_id}`);
+    if (!streamResp.ok) throw new Error(`Stream HTTP ${streamResp.status}`);
+
+    const text = await streamResp.text();
+    const dataLine = text.split("\n").find(line => line.startsWith("data: "));
+    if (!dataLine) throw new Error("Model çıktısı ayrıştırılamadı: " + text.slice(0, 200));
+
+    const dataArr = JSON.parse(dataLine.slice(6));
+    const output = dataArr[0];
+
+    loading.classList.remove("visible");
+    showResult(output);
+  } catch (err) {
+    loading.classList.remove("visible");
+    showError(
+      `İstek başarısız: ${err.message}\n\n` +
+      "(Colab oturumu kapanmış, tunnel süresi dolmuş veya CORS " +
+      "engeli olabilir — Colab hücresinin hâlâ çalıştığından emin ol.)"
+    );
+  }
+}
+
+function showResult(output) {
+  const resultCard = document.getElementById("gs-result-card");
+  resultCard.classList.remove("err");
+  resultCard.classList.add("visible");
+
+  const m = output.match(/Uygunluk skoru:\s*(\d+)\s*\/\s*10/);
+  const score = m ? parseInt(m[1], 10) : null;
+
+  const scoreEl = document.getElementById("result-score");
+  scoreEl.className = "result-score " + scoreClass(score);
+  scoreEl.innerHTML = `${score ?? "?"}<small>/10</small>`;
+
+  document.getElementById("result-reason").textContent = output;
+}
+
+function showError(message) {
+  const resultCard = document.getElementById("gs-result-card");
+  resultCard.classList.add("visible", "err");
+  document.getElementById("result-score").className = "result-score score-none";
+  document.getElementById("result-score").innerHTML = `!<small>err</small>`;
+  document.getElementById("result-reason").innerHTML =
+    `<span class="result-error"></span>`;
+  document.querySelector("#result-reason .result-error").textContent = message;
+}
+
+function showInsufficientData(minutes) {
+  const resultCard = document.getElementById("gs-result-card");
+  resultCard.classList.add("visible", "warn");
+  document.getElementById("result-score").className = "result-score score-none";
+  document.getElementById("result-score").innerHTML = `–<small>n/a</small>`;
+  document.getElementById("result-reason").innerHTML =
+    `<span class="result-warn"></span>`;
+  document.querySelector("#result-reason .result-warn").textContent =
+    `⚠️ Yetersiz Veri: Bu oyuncu sezonda çok az dakika aldığı için ` +
+    `(${minutes} dakika) güvenilir bir analiz üretilemiyor. Model, ` +
+    `sınırlı örneklemli oyuncularda tutarsız sonuçlar verebiliyor.`;
+}
+
+document.getElementById("gs-player-search").addEventListener("input", (e) => {
+  const label = e.target.value;
+  const player = PLAYER_LOOKUP.get(label);
+  if (player) {
+    runAnalysis(player);
+  }
+});
+
+loadData();
+</script>
+
+</body>
+</html>

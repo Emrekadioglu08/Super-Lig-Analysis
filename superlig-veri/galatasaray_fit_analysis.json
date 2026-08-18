@@ -1,0 +1,97 @@
+[
+  {
+    "instruction": "Bu oyuncu Galatasaray'ın oyun stiline uygun mu?",
+    "input": "D. Mertens - Attacker - 45 dk, 0 gol, 0 asist, %100 pas isabeti, 0 başarılı dribbling",
+    "output": "45 dakikalık örneklem, profil kriterleri açısından güvenilir bir değerlendirme yapmaya yetmiyor. %100 pas isabeti tek bir kısa performansın yanıltıcı bir yansıması olabilir; forvet/kanat üretkenliği (gol-asist) hiç görünmüyor. Deneyimli bir rotasyon oyuncusu izlenimi veriyor ama mevcut veriyle profile uygunluğu ölçülemez."
+  },
+  {
+    "instruction": "Bu oyuncu Galatasaray'ın oyun stiline uygun mu?",
+    "input": "U. Çakır - Goalkeeper - 2880 dk, 3 sarı kart, 3/3 dribbling",
+    "output": "Kaleci olduğu için skorlama kriterlerinin (pres, kanat, orta saha, forvet) hiçbiri doğrudan uygulanmıyor. Sezonun tamamına yakınını oynamış olması (2880 dk) takımın birinci kalecisi ve savunma organizasyonunun sabit noktası olduğunu gösteriyor, bu da 'kompakt savunma bloğu' yaklaşımı için dolaylı bir güven unsuru. Disiplin notu iyi (yalnızca 3 sarı kart)."
+  },
+  {
+    "instruction": "Bu oyuncu Galatasaray'ın oyun stiline uygun mu?",
+    "input": "K. Ayhan - Defender - 1649 dk, 1 gol, 3 asist, 9/14 dribbling (%64), 6 sarı kart",
+    "output": "Bir defans oyuncusu için 1 gol + 3 asist dikkat çekici bir hücum katkısı ve %64'lük dribbling başarı oranı topla ileri çıkabilme yeteneğine işaret ediyor — bu da 3'lü/4'lü sisteme uyum sağlayabilen esnek bek profiliyle örtüşüyor. Top kazanma/pres verisi elimizde olmadığı için savunma tarafındaki katkısı tam ölçülemiyor, ancak genel profil 'pozisyon esnekliği' kriterine olumlu yanıt veriyor."
+  },
+  {
+    "instruction": "Bu oyuncu Galatasaray'ın oyun stiline uygun mu?",
+    "input": "H. Dervişoğlu - Forward - 1583 dk, 3 gol, 3 asist, 37/77 dribbling (%48), 2 sarı kart",
+    "output": "Fiziksel forvet tipolojisiyle dengeli bir gol-asist katkısı (3-3) sunuyor ve orta seviyede bir dribbling hacmi (77 deneme) hareketliliğini gösteriyor. Çift forvet sistemi için makul bir ikinci forvet adayı olabilir, ancak Osimhen ayarındaki bir üretkenlikten uzak; disiplin notu iyi (2 sarı kart)."
+  },
+  {
+    "instruction": "Bu oyuncu Galatasaray'ın oyun stiline uygun mu?",
+    "input": "E. Elmalı - Defender - 870 dk, 0 asist, 7/10 dribbling (%70), 2 sarı kart",
+    "output": "870 dakikalık orta düzey örneklemde %70 dribbling başarı oranı topla çıkma becerisi açısından olumlu bir sinyal, fakat asist/gol katkısı sıfır ve pas isabeti verisi eksik. Pozisyon esnekliği kriterine dair sınırlı ama olumlu bir gösterge sunuyor, kesin yargı için daha fazla dakika gerekiyor."
+  },
+  {
+    "instruction": "Bu oyuncu Galatasaray'ın oyun stiline uygun mu?",
+    "input": "A. Bardakcı - Defender - 2757 dk, 3 gol, 2 asist, %43 pas isabeti, 5/7 dribbling, 4 sarı kart",
+    "output": "Sezonun neredeyse tamamını oynamış (2757 dk) kilit bir stoper ve 3 gol + 2 asistle set-piece/hücum katkısı yüksek — esnek, ileri çıkabilen bek/stoper kriterine güçlü bir örnek. %43'lük pas isabeti diğer oyunculara kıyasla düşük görünüyor ve profildeki 'savunma koordinasyon sorunları' zayıf noktasıyla örtüşebilir, bu rakam ayrıca doğrulanmalı."
+  },
+  {
+    "instruction": "Bu oyuncu Galatasaray'ın oyun stiline uygun mu?",
+    "input": "G. Güvenç - Goalkeeper - 91 dk, 0 asist",
+    "output": "Sadece 91 dakikalık yedek kaleci örneklemi, herhangi bir kriter için anlamlı bir değerlendirme sağlamıyor. Skorlama kriterleri saha oyuncularına yönelik olduğu için bu pozisyon zaten değerlendirme dışında kalıyor."
+  },
+  {
+    "instruction": "Bu oyuncu Galatasaray'ın oyun stiline uygun mu?",
+    "input": "I. Jakobs - Defender - 1189 dk, 2 asist, 1/4 dribbling (%25), 2 sarı kart",
+    "output": "Sol bek rotasyonunda orta düzeyde dakika almış (1189 dk) ve 2 asistle hücuma sınırlı katkı sağlamış, ancak dribbling başarı oranı düşük (%25) topla ileri çıkma konusunda zorlandığını gösteriyor. Esnek bek profili kriterine kısmen uyuyor, disiplin notu iyi."
+  },
+  {
+    "instruction": "Bu oyuncu Galatasaray'ın oyun stiline uygun mu?",
+    "input": "A. Kutucu - Forward - 1472 dk, 8 gol, 6 asist, 25/52 dribbling (%48), 6 sarı kart",
+    "output": "8 gol + 6 asistlik çift yönlü üretkenlik, 'hem gol hem asist üreten kanat oyuncusu' kriteriyle doğrudan örtüşüyor ve 52 dribbling denemesiyle sürekli 1v1 üstünlük arayan bir profil çiziyor. İçe kat eden kanat rolü için güçlü bir aday; disiplin notu (6 sarı) orta düzeyde takip gerektiriyor."
+  },
+  {
+    "instruction": "Bu oyuncu Galatasaray'ın oyun stiline uygun mu?",
+    "input": "K. Demirbay - Midfielder - 585 dk, 1 asist, 3/7 dribbling (%43)",
+    "output": "Sınırlı dakika (585 dk) ve pas isabeti verisinin eksikliği, orta saha dengesi kriteri (oyun kurucu/defansif ikili) açısından net bir sonuca varmayı zorlaştırıyor. Tek asistlik katkı mütevazı, rotasyon oyuncusu profili izlenimi veriyor."
+  },
+  {
+    "instruction": "Bu oyuncu Galatasaray'ın oyun stiline uygun mu?",
+    "input": "V. Osimhen - Forward - 2292 dk, 26 gol, 5 asist, 21/41 dribbling (%51), 4 sarı kart",
+    "output": "26 gollük üretkenlik lig genelinde istisnai bir seviye ve çift forvet sisteminin merkez santrforu için ideal fiziksel + hareketli profili tanımlıyor. 2292 dakikada bu skor oranı ve %51 dribbling başarı oranıyla forvet profili kriterini fazlasıyla karşılıyor; disiplin notu da makul (4 sarı)."
+  },
+  {
+    "instruction": "Bu oyuncu Galatasaray'ın oyun stiline uygun mu?",
+    "input": "M. Lemina - Midfielder - 801 dk, 1 gol, 2 asist, 7/12 dribbling (%58)",
+    "output": "801 dakikalık orta düzey örneklemde dengeli bir katkı (1 gol + 2 asist) ve iyi bir dribbling başarı oranı (%58) gösteriyor. Pas isabeti verisi eksik olduğu için oyun kurucu mu yoksa defansif orta saha mı olduğu netleşmiyor, ama genel profil orta saha dengesi kriterine ılımlı-olumlu katkı sunuyor."
+  },
+  {
+    "instruction": "Bu oyuncu Galatasaray'ın oyun stiline uygun mu?",
+    "input": "R. Sallai - Defender - 1635 dk, 2 gol, 1 asist, 10/25 dribbling (%40), 10 sarı kart",
+    "output": "1635 dakikada 2 gol + 1 asistle hücuma katkı sağlayan kanat bek/defans profili, esnek pozisyon kriterine kısmen uyuyor. Ancak 10 sarı kart -kadrodaki en yüksek disiplin cezası- profildeki 'savunma koordinasyon sorunları' zayıf noktasıyla örtüşen bir risk sinyali; agresif ama kontrolsüz bir oyun tarzına işaret ediyor."
+  },
+  {
+    "instruction": "Bu oyuncu Galatasaray'ın oyun stiline uygun mu?",
+    "input": "B. Yılmaz - Forward - 2609 dk, 12 gol, 3 asist, 46/116 dribbling (%40), 9 sarı kart",
+    "output": "Sezonun büyük kısmını oynamış (2609 dk) ve 12 gol + 116 dribbling denemesiyle sürekli hücum tehdidi oluşturan bir forvet/kanat profili çiziyor; çift forvet sistemine uygun yüksek hacimli bir oyuncu. 9 sarı kart disiplin açısından dikkat gerektiriyor, ancak üretkenliği profildeki hücum yaklaşımıyla güçlü şekilde örtüşüyor."
+  },
+  {
+    "instruction": "Bu oyuncu Galatasaray'ın oyun stiline uygun mu?",
+    "input": "K. Aktürkoğlu - Forward - 174 dk, 2 gol, 2 asist, 6/10 dribbling (%60)",
+    "output": "Sadece 174 dakikada 2 gol + 2 asist üretmesi, örneklem küçük olsa da dakika başına verimliliğin yüksek olduğunu gösteriyor. %60 dribbling başarı oranıyla içe kat eden, çift yönlü kanat oyuncusu kriterine uyan bir profil sergiliyor; daha fazla dakikayla değerlendirme netleşir."
+  },
+  {
+    "instruction": "Bu oyuncu Galatasaray'ın oyun stiline uygun mu?",
+    "input": "B. Kutlu - Midfielder - 864 dk, 1 asist, 12/24 dribbling (%50), 1 sarı kart",
+    "output": "864 dakikada 1 asist ve %50 dribbling başarı oranıyla orta düzey, disiplinli (yalnızca 1 sarı kart) bir orta saha performansı sergiliyor. Pas isabeti verisi eksik olduğundan oyun kurucu/defansif orta saha ayrımı netleşmiyor, ancak disiplin notu profildeki 'dengeli pres' ihtiyacına uygun bir sinyal."
+  },
+  {
+    "instruction": "Bu oyuncu Galatasaray'ın oyun stiline uygun mu?",
+    "input": "E. Akman - Midfielder - 28 dk",
+    "output": "28 dakikalık örneklem herhangi bir kriter için anlamlı değerlendirme yapmaya yetmiyor. Genç/rotasyon dışı bir oyuncu izlenimi veriyor, profile uygunluk hakkında yorum yapılamaz."
+  },
+  {
+    "instruction": "Bu oyuncu Galatasaray'ın oyun stiline uygun mu?",
+    "input": "A. Ünyay - Defender - 1 dk",
+    "output": "1 dakikalık örneklem istatistiksel olarak yok denecek kadar az; hiçbir kritere göre değerlendirme yapılamaz. Kadroda marjinal bir rol izlenimi veriyor."
+  },
+  {
+    "instruction": "Bu oyuncu Galatasaray'ın oyun stiline uygun mu?",
+    "input": "Berat Luş - Forward - 12 dk, 1/3 dribbling",
+    "output": "12 dakikalık örneklem anlamlı bir değerlendirme için yetersiz. Genç bir forvet adayı olabilir ama mevcut veriyle forvet profili kriterine uygunluğu hakkında yorum yapılamaz."
+  }
+]

@@ -1,0 +1,5938 @@
+[
+ {
+  "oyuncu": "A. Aktaş",
+  "takim": "Adana Demirspor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 2,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 4,
+   "Bek": 1,
+   "Stoper": 2
+  },
+  "onerilen_pozisyon": "Orta Saha (Defansif)",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "396 dk, düşük katkı, yüksek kart oranı; pas verisi yok, defansif orta saha tahmini kart/dakika oranına dayanıyor."
+ },
+ {
+  "oyuncu": "A. Aymbetov",
+  "takim": "Adana Demirspor",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 6,
+   "Kanat": 3,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Forvet",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "5 gol/1266 dk makul santrfor katkısı, dribling düşük, pas verisi yok."
+ },
+ {
+  "oyuncu": "A. Kol",
+  "takim": "Adana Demirspor",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 4,
+   "Kanat": 9,
+   "Orta Saha (Oyun Kurucu)": 5,
+   "Orta Saha (Defansif)": 3,
+   "Bek": 4,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": true,
+  "not": "1 gol 5 asist, 54/115 top sürme; klasik santrfor değil, kanat/ikinci forvet profili çok belirgin."
+ },
+ {
+  "oyuncu": "A. Kurtulan",
+  "takim": "Adana Demirspor",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 4,
+   "Kanat": 8,
+   "Orta Saha (Oyun Kurucu)": 4,
+   "Orta Saha (Defansif)": 3,
+   "Bek": 4,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": true,
+  "not": "2250 dk'da 1 gol 3 asist, yüksek dribling hacmi; gol üretkenliği zayıf ama kanat becerileri güçlü."
+ },
+ {
+  "oyuncu": "Ahmet Yilmaz",
+  "takim": "Adana Demirspor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Orta Saha (Oyun Kurucu)",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "Sadece 2 dakika, anlamlı değerlendirme yapılamıyor."
+ },
+ {
+  "oyuncu": "Ali Arda Yildiz",
+  "takim": "Adana Demirspor",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 2,
+   "Stoper": 2
+  },
+  "onerilen_pozisyon": "Stoper",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "106 dk, veri çok kısıtlı, pas isabeti yok."
+ },
+ {
+  "oyuncu": "Ali Fidan",
+  "takim": "Adana Demirspor",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Stoper",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "17 dakika, örneklem yetersiz."
+ },
+ {
+  "oyuncu": "B. Balat",
+  "takim": "Adana Demirspor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 4,
+   "Orta Saha (Oyun Kurucu)": 3,
+   "Orta Saha (Defansif)": 5,
+   "Bek": 2,
+   "Stoper": 2
+  },
+  "onerilen_pozisyon": "Orta Saha (Defansif)",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "1579 dk, düşük kart (1), düşük hücum katkısı; disiplinli defansif orta saha profiline yakın, pas verisi yok."
+ },
+ {
+  "oyuncu": "B. Ersoy",
+  "takim": "Adana Demirspor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 2,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 5,
+   "Bek": 1,
+   "Stoper": 2
+  },
+  "onerilen_pozisyon": "Orta Saha (Defansif)",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "974 dk, çok düşük dribling/hücum katkısı, tipik iş gücü orta saha profili; pas verisi yok."
+ },
+ {
+  "oyuncu": "B. Fougeu",
+  "takim": "Adana Demirspor",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 4,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 3,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "484 dk küçük örneklem, dribling/asist oranı kanada işaret ediyor ama forvet ile aynı hücum bloğunda kaldığı için uyumsuzluk sayılmadı."
+ },
+ {
+  "oyuncu": "Beytullah Gezer",
+  "takim": "Adana Demirspor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Orta Saha (Oyun Kurucu)",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "8 dakika, örneklem yok denecek kadar az."
+ },
+ {
+  "oyuncu": "Demir Yavuz",
+  "takim": "Adana Demirspor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Orta Saha (Oyun Kurucu)",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "29 dakika, yetersiz veri."
+ },
+ {
+  "oyuncu": "F. Shehu",
+  "takim": "Adana Demirspor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 2,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Orta Saha (Defansif)",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "60 dakika, çok kısıtlı örneklem."
+ },
+ {
+  "oyuncu": "Gokdeniz Tunc",
+  "takim": "Adana Demirspor",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 2,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Forvet",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "61 dakika, veri kısıtlı."
+ },
+ {
+  "oyuncu": "Kadir Karayiğit",
+  "takim": "Adana Demirspor",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Stoper",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "8 dakika, veri yok."
+ },
+ {
+  "oyuncu": "M. Mohammadi",
+  "takim": "Adana Demirspor",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 2,
+   "Stoper": 2
+  },
+  "onerilen_pozisyon": "Stoper",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "180 dakika, sınırlı örneklem."
+ },
+ {
+  "oyuncu": "M. Nourani",
+  "takim": "Adana Demirspor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Orta Saha (Defansif)",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "91 dakika, veri kısıtlı."
+ },
+ {
+  "oyuncu": "Maestro",
+  "takim": "Adana Demirspor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Orta Saha (Defansif)",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "120 dakika, örneklem küçük."
+ },
+ {
+  "oyuncu": "Osman Kaynak",
+  "takim": "Adana Demirspor",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 3,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 2,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "581 dk, düşük katkı; forvet/kanat aynı hücum bloğunda kaldığından uyumsuzluk sayılmadı."
+ },
+ {
+  "oyuncu": "Ozan Demirbag",
+  "takim": "Adana Demirspor",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 3,
+   "Kanat": 4,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 2,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "879 dk'da 1 gol, orta düzey dribling; aynı hücum bloğu içi tercih."
+ },
+ {
+  "oyuncu": "S. Güler",
+  "takim": "Adana Demirspor",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 2,
+   "Orta Saha (Oyun Kurucu)": 3,
+   "Orta Saha (Defansif)": 3,
+   "Bek": 5,
+   "Stoper": 4
+  },
+  "onerilen_pozisyon": "Bek",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "1800 dk, 2 gol, pas isabeti %40 (nadir mevcut veri), yüksek kart; hücuma katılan bek profili."
+ },
+ {
+  "oyuncu": "S. Kavrazlı",
+  "takim": "Adana Demirspor",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 5,
+   "Kanat": 3,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Forvet",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "693 dk'da 4 gol, iyi gol oranı, düşük dribling; santrfor katkısı net."
+ },
+ {
+  "oyuncu": "Samet Duyur",
+  "takim": "Adana Demirspor",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Forvet",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "8 dakika, veri yok."
+ },
+ {
+  "oyuncu": "Sefa Gülay",
+  "takim": "Adana Demirspor",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Forvet",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "20 dakika, veri yok."
+ },
+ {
+  "oyuncu": "T. Aydoğan",
+  "takim": "Adana Demirspor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 4,
+   "Orta Saha (Oyun Kurucu)": 3,
+   "Orta Saha (Defansif)": 4,
+   "Bek": 3,
+   "Stoper": 2
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": true,
+  "not": "2269 dk, 1 gol, orta dribling ama çok yüksek kart (9); box-to-box orta saha yerine kanat hareketliliği öne çıkıyor, ancak yüksek kart sayısı disiplin sorununa işaret ediyor."
+ },
+ {
+  "oyuncu": "T. Kalender",
+  "takim": "Adana Demirspor",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 2,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 3,
+   "Bek": 5,
+   "Stoper": 3
+  },
+  "onerilen_pozisyon": "Bek",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "1947 dk, 1 gol 1 asist, kırmızı kart 1; hücuma katılan yan bek profili, dribling verisi yok."
+ },
+ {
+  "oyuncu": "Y. Barası",
+  "takim": "Adana Demirspor",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 8,
+   "Kanat": 6,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 2,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Forvet",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "2196 dk'da 8 gol 2 asist, güçlü santrfor üretkenliği ve dribling; çift forvet uyumuna aday."
+ },
+ {
+  "oyuncu": "Yusuf Buğra Demirkıran",
+  "takim": "Adana Demirspor",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 2,
+   "Stoper": 2
+  },
+  "onerilen_pozisyon": "Stoper",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "172 dakika, sınırlı veri."
+ },
+ {
+  "oyuncu": "Yücel Gürol",
+  "takim": "Adana Demirspor",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Stoper",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "12 dakika, veri yok."
+ },
+ {
+  "oyuncu": "É. Michut",
+  "takim": "Adana Demirspor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Orta Saha (Defansif)",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "169 dakika, sınırlı örneklem."
+ },
+ {
+  "oyuncu": "İ. Çelik",
+  "takim": "Adana Demirspor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 5,
+   "Orta Saha (Oyun Kurucu)": 3,
+   "Orta Saha (Defansif)": 3,
+   "Bek": 3,
+   "Stoper": 2
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": true,
+  "not": "1717 dk, iyi dribling (26/43) ama gol/asist yok; yüksek kart (7) disiplin sorunu, kanat hareketliliği belirgin."
+ },
+ {
+  "oyuncu": "A. Usluoğlu",
+  "takim": "Alanyaspor",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Forvet",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "114 dakika, sınırlı örneklem."
+ },
+ {
+  "oyuncu": "B. Bulut",
+  "takim": "Alanyaspor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Orta Saha (Oyun Kurucu)",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "98 dakika, veri yok."
+ },
+ {
+  "oyuncu": "B. Çeken",
+  "takim": "Alanyaspor",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Forvet",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "1 dakika, veri yok."
+ },
+ {
+  "oyuncu": "Batuhan Yavuz",
+  "takim": "Alanyaspor",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 2,
+   "Stoper": 2
+  },
+  "onerilen_pozisyon": "Orta Saha (Oyun Kurucu)",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "90 dk, tek maçlık pas isabeti (%59) haricinde veri yok; küçük örneklemde OSOK hafif öne çıktı ama güvenilir değil."
+ },
+ {
+  "oyuncu": "Bruno Viana",
+  "takim": "Alanyaspor",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 2,
+   "Stoper": 3
+  },
+  "onerilen_pozisyon": "Stoper",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "2373 dk oynamış güvenilen stoper ama 9 sarı+3 kırmızı kart disiplin notunu düşürüyor; pas verisi yok."
+ },
+ {
+  "oyuncu": "E. Karaca",
+  "takim": "Alanyaspor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 4,
+   "Orta Saha (Oyun Kurucu)": 3,
+   "Orta Saha (Defansif)": 4,
+   "Bek": 2,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Orta Saha (Defansif)",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "1815 dk, gol/asist yok, orta dribling; iş gücü orta saha profili, pas verisi yok."
+ },
+ {
+  "oyuncu": "E. Keskin",
+  "takim": "Alanyaspor",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 3,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 4,
+   "Stoper": 2
+  },
+  "onerilen_pozisyon": "Bek",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "504 dk'da 1 gol, sınırlı örneklem."
+ },
+ {
+  "oyuncu": "F. Aksoy",
+  "takim": "Alanyaspor",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 2,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 3,
+   "Bek": 3,
+   "Stoper": 3
+  },
+  "onerilen_pozisyon": "Orta Saha (Defansif)",
+  "pozisyon_uyumsuzlugu": true,
+  "not": "1595 dk, gol/asist yok, dribling %100(11/11) ilginç ama küçük hacimli; kart oranı ve düşük hücum katkısı defansif orta saha/stoper arası bir profil çiziyor, savunma-orta saha sınırında görülüyor."
+ },
+ {
+  "oyuncu": "F. Aliti",
+  "takim": "Alanyaspor",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 2,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 4,
+   "Stoper": 4
+  },
+  "onerilen_pozisyon": "Bek",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "3046 dk (tam sezon), 1 gol, %41 pas isabeti (nadir veri), yüksek kart; güvenilen ama disiplini orta bek."
+ },
+ {
+  "oyuncu": "F. Hadërgjonaj",
+  "takim": "Alanyaspor",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 3,
+   "Kanat": 6,
+   "Orta Saha (Oyun Kurucu)": 3,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 7,
+   "Stoper": 2
+  },
+  "onerilen_pozisyon": "Bek",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "2815 dk, 4 gol 5 asist, iyi dribling; hücuma katılan modern bek/kanat bek profili, çok üretken."
+ },
+ {
+  "oyuncu": "G. Makouta",
+  "takim": "Alanyaspor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 5,
+   "Orta Saha (Oyun Kurucu)": 4,
+   "Orta Saha (Defansif)": 3,
+   "Bek": 3,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": true,
+  "not": "2429 dk, 1 gol 2 asist, iyi dribling (19/43); geniş alanda oynayan hareketli orta saha, kanat özellikleri baskın."
+ },
+ {
+  "oyuncu": "Hwang Ui-Jo",
+  "takim": "Alanyaspor",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 7,
+   "Kanat": 5,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Forvet",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "1477 dk'da 7 gol, güçlü gol oranı, klasik santrfor."
+ },
+ {
+  "oyuncu": "J. Balkovec",
+  "takim": "Alanyaspor",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 3,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 5,
+   "Stoper": 2
+  },
+  "onerilen_pozisyon": "Bek",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "1737 dk, 1 gol 2 asist, hücuma katılan bek."
+ },
+ {
+  "oyuncu": "Juan Christian",
+  "takim": "Alanyaspor",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 2,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "83 dakika, örneklem çok küçük."
+ },
+ {
+  "oyuncu": "Loide Augusto",
+  "takim": "Alanyaspor",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 4,
+   "Kanat": 8,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 3,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "1487 dk, 2 gol 4 asist, yüksek dribling (36/65); tipik kanat profili, forvet ile aynı hücum bloğunda kaldığından uyumsuzluk sayılmadı."
+ },
+ {
+  "oyuncu": "Maestro",
+  "takim": "Alanyaspor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 6,
+   "Orta Saha (Oyun Kurucu)": 4,
+   "Orta Saha (Defansif)": 3,
+   "Bek": 3,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": true,
+  "not": "2808 dk, 1 gol 1 asist ama çok yüksek dribling (43/64); hücumcu orta saha/kanat arası, kanat becerileri öne çıkıyor."
+ },
+ {
+  "oyuncu": "N. Janvier",
+  "takim": "Alanyaspor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 6,
+   "Orta Saha (Oyun Kurucu)": 4,
+   "Orta Saha (Defansif)": 3,
+   "Bek": 3,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": true,
+  "not": "2052 dk, 1 gol 4 asist, iyi dribling; asist üretimi ve dribling kanat profiline işaret ediyor."
+ },
+ {
+  "oyuncu": "Nuno Lima",
+  "takim": "Alanyaspor",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 2,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 3,
+   "Stoper": 3
+  },
+  "onerilen_pozisyon": "Bek",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "2556 dk, 2 gol, %41 pas isabeti, çok yüksek kart (12); disiplin sorunu belirgin."
+ },
+ {
+  "oyuncu": "Richard",
+  "takim": "Alanyaspor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 6,
+   "Orta Saha (Oyun Kurucu)": 4,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 3,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": true,
+  "not": "2646 dk, 1 gol 3 asist, iyi dribling ama 12 sarı kart yüksek; kanat/ofansif orta saha karışımı, disiplin zayıf."
+ },
+ {
+  "oyuncu": "S. Dursun",
+  "takim": "Alanyaspor",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Forvet",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "342 dakika, düşük katkı, örneklem sınırlı."
+ },
+ {
+  "oyuncu": "T. Vilhena",
+  "takim": "Alanyaspor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 4,
+   "Orta Saha (Oyun Kurucu)": 4,
+   "Orta Saha (Defansif)": 3,
+   "Bek": 2,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": true,
+  "not": "948 dk'da 2 gol 1 asist, verimli katkı oranı; ofansif orta saha/kanat arası."
+ },
+ {
+  "oyuncu": "U. Toy",
+  "takim": "Alanyaspor",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Stoper",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "3 dakika, veri yok."
+ },
+ {
+  "oyuncu": "Y. Karademir",
+  "takim": "Alanyaspor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Orta Saha (Oyun Kurucu)",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "3 dakika, veri yok."
+ },
+ {
+  "oyuncu": "Y. Özdemir",
+  "takim": "Alanyaspor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 4,
+   "Kanat": 6,
+   "Orta Saha (Oyun Kurucu)": 3,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 2,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": true,
+  "not": "2666 dk, 5 gol 2 asist, iyi dribling ama 10 sarı+1 kırmızı; ofansif kanat/orta saha profili, disiplin zayıf."
+ },
+ {
+  "oyuncu": "İ. Çelik",
+  "takim": "Alanyaspor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 5,
+   "Orta Saha (Oyun Kurucu)": 3,
+   "Orta Saha (Defansif)": 3,
+   "Bek": 3,
+   "Stoper": 2
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": true,
+  "not": "1717 dk, gol/asist yok ama dribling (26/43) iyi, 7 sarı kart; kanat hareketliliği öne çıkıyor."
+ },
+ {
+  "oyuncu": "A. Dursun",
+  "takim": "Antalyaspor",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 2,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 3,
+   "Stoper": 2
+  },
+  "onerilen_pozisyon": "Bek",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "501 dk, sınırlı örneklem, gol/asist yok."
+ },
+ {
+  "oyuncu": "A. Gaich",
+  "takim": "Antalyaspor",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 7,
+   "Kanat": 4,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Forvet",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "1240 dk'da 8 gol, güçlü gol oranı, klasik santrfor."
+ },
+ {
+  "oyuncu": "A. Gerxhaliu",
+  "takim": "Antalyaspor",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 2,
+   "Stoper": 3
+  },
+  "onerilen_pozisyon": "Stoper",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "616 dk, düşük kart, disiplinli; pas verisi yok."
+ },
+ {
+  "oyuncu": "A. Townsend",
+  "takim": "Antalyaspor",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 5,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 2,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "642 dk, gol yok ama dribling (9/16) iyi; kanat/forvet aynı hücum bloğu."
+ },
+ {
+  "oyuncu": "Ali Demirbilek",
+  "takim": "Antalyaspor",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Forvet",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "10 dakika, veri yok."
+ },
+ {
+  "oyuncu": "B. Balcı",
+  "takim": "Antalyaspor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 3,
+   "Orta Saha (Oyun Kurucu)": 3,
+   "Orta Saha (Defansif)": 3,
+   "Bek": 2,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Orta Saha (Oyun Kurucu)",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "1290 dk, 1 asist, orta düzey dribling; pas verisi yok."
+ },
+ {
+  "oyuncu": "B. Samudio",
+  "takim": "Antalyaspor",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 7,
+   "Kanat": 6,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Forvet",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "2341 dk'da 7 gol 1 asist, düşük kart, verimli ve disiplinli santrfor."
+ },
+ {
+  "oyuncu": "B. Öztürk",
+  "takim": "Antalyaspor",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 2,
+   "Stoper": 3
+  },
+  "onerilen_pozisyon": "Stoper",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "579 dk, düşük kart, sınırlı örneklem."
+ },
+ {
+  "oyuncu": "Berkay Topdemir",
+  "takim": "Antalyaspor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Orta Saha (Oyun Kurucu)",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "22 dakika, veri yok."
+ },
+ {
+  "oyuncu": "Burak İngenç",
+  "takim": "Antalyaspor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Orta Saha (Defansif)",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "201 dakika, sınırlı örneklem."
+ },
+ {
+  "oyuncu": "E. Rakip",
+  "takim": "Antalyaspor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 4,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 2,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": true,
+  "not": "1845 dk, 1 gol 1 asist, dribling var ama 10 sarı+1 kırmızı kart yüksek disiplinsizlik; hücumcu kanat/orta saha karışımı."
+ },
+ {
+  "oyuncu": "E. Uzun",
+  "takim": "Antalyaspor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Orta Saha (Oyun Kurucu)",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "104 dakika, veri yetersiz."
+ },
+ {
+  "oyuncu": "E. Uzunhan",
+  "takim": "Antalyaspor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Orta Saha (Defansif)",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "291 dakika, sınırlı örneklem."
+ },
+ {
+  "oyuncu": "E. Yeşilyurt",
+  "takim": "Antalyaspor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 5,
+   "Orta Saha (Oyun Kurucu)": 3,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 2,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": true,
+  "not": "943 dk'da 4 asist, iyi dribling (10/17); yaratıcı kanat oyuncusu profili."
+ },
+ {
+  "oyuncu": "G. Vural",
+  "takim": "Antalyaspor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 4,
+   "Orta Saha (Oyun Kurucu)": 3,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 2,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": true,
+  "not": "2313 dk, 1 asist, orta dribling ama 4 sarı+1 kırmızı; kanat/ofansif orta saha profili."
+ },
+ {
+  "oyuncu": "Hasan Yakub İlçin",
+  "takim": "Antalyaspor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Orta Saha (Oyun Kurucu)",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "126 dakika, veri yetersiz."
+ },
+ {
+  "oyuncu": "J. Kałuziński",
+  "takim": "Antalyaspor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 7,
+   "Orta Saha (Oyun Kurucu)": 4,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 3,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": true,
+  "not": "2568 dk'da 8 asist, çok yüksek asist üretimi; klasik kanat/kreatif kanat profili çok net."
+ },
+ {
+  "oyuncu": "M. Yılmaz",
+  "takim": "Antalyaspor",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 4,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 6,
+   "Stoper": 2
+  },
+  "onerilen_pozisyon": "Bek",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "980 dk'da 2 asist, iyi dribling (12/19); hücuma katılan bek."
+ },
+ {
+  "oyuncu": "O. Petrusenko",
+  "takim": "Antalyaspor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 4,
+   "Orta Saha (Oyun Kurucu)": 3,
+   "Orta Saha (Defansif)": 3,
+   "Bek": 2,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": true,
+  "not": "1070 dk, gol/asist yok ama %92 dribling başarı oranı (11/12) dikkat çekici; teknik kanat profiline yakın."
+ },
+ {
+  "oyuncu": "R. Safouri",
+  "takim": "Antalyaspor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 3,
+   "Kanat": 5,
+   "Orta Saha (Oyun Kurucu)": 3,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 2,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": true,
+  "not": "1491 dk'da 4 gol 1 asist, iyi dribling; ofansif kanat/ikinci forvet profili."
+ },
+ {
+  "oyuncu": "S. Dikmen",
+  "takim": "Antalyaspor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 3,
+   "Kanat": 3,
+   "Orta Saha (Oyun Kurucu)": 3,
+   "Orta Saha (Defansif)": 4,
+   "Bek": 2,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Orta Saha (Defansif)",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "1586 dk'da 4 gol, düşük kart (1); gol atan disiplinli orta saha."
+ },
+ {
+  "oyuncu": "S. Larsson",
+  "takim": "Antalyaspor",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 6,
+   "Kanat": 8,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 2,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": true,
+  "not": "2380 dk'da 6 gol 5 asist, yüksek dribling hacmi (22/61); geniş oynayan hücumcu, kanat profili baskın."
+ },
+ {
+  "oyuncu": "Taha Osman Özmert",
+  "takim": "Antalyaspor",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Forvet",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "33 dakika, veri yok."
+ },
+ {
+  "oyuncu": "Thalisson Kelven",
+  "takim": "Antalyaspor",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 2,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 5,
+   "Stoper": 3
+  },
+  "onerilen_pozisyon": "Bek",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "2611 dk'da 2 gol, çok yüksek kart (10); hücuma katılan ama disiplinsiz bek."
+ },
+ {
+  "oyuncu": "B. Özdemir",
+  "takim": "Başakşehir",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 3,
+   "Orta Saha (Oyun Kurucu)": 3,
+   "Orta Saha (Defansif)": 3,
+   "Bek": 2,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Orta Saha (Oyun Kurucu)",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "2072 dk, 2 asist, orta dribling; pas verisi yok."
+ },
+ {
+  "oyuncu": "D. Türüç",
+  "takim": "Başakşehir",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 3,
+   "Kanat": 8,
+   "Orta Saha (Oyun Kurucu)": 4,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 3,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": true,
+  "not": "2256 dk'da 5 gol 7 asist, yüksek dribling (24/42); dengeli kanat üretkenliği çok belirgin, klasik orta saha değil."
+ },
+ {
+  "oyuncu": "Davidson",
+  "takim": "Başakşehir",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 5,
+   "Kanat": 5,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Forvet",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "1031 dk'da 3 gol, iyi dribling; santrfor/kanat forvet karışımı."
+ },
+ {
+  "oyuncu": "I. Brnić",
+  "takim": "Başakşehir",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 5,
+   "Kanat": 3,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Forvet",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "539 dk'da 3 gol, iyi gol oranı, klasik santrfor."
+ },
+ {
+  "oyuncu": "J. Kałuziński",
+  "takim": "Başakşehir",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 7,
+   "Orta Saha (Oyun Kurucu)": 4,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 3,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": true,
+  "not": "2568 dk'da 8 asist; klasik yaratıcı kanat oyuncusu."
+ },
+ {
+  "oyuncu": "J. Opoku",
+  "takim": "Başakşehir",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 3,
+   "Kanat": 4,
+   "Orta Saha (Oyun Kurucu)": 3,
+   "Orta Saha (Defansif)": 3,
+   "Bek": 6,
+   "Stoper": 3
+  },
+  "onerilen_pozisyon": "Bek",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "2619 dk'da 3 gol 2 asist, %43 pas isabeti, iyi dribling; çok üretken hücuma katılan bek."
+ },
+ {
+  "oyuncu": "K. Piątek",
+  "takim": "Başakşehir",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 10,
+   "Kanat": 4,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Forvet",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "2618 dk'da 21 gol, ligin en yüksek gol üretkenliklerinden; klasik santrfor, çift forvette güçlü kombinasyon adayı."
+ },
+ {
+  "oyuncu": "Lucas Lima",
+  "takim": "Başakşehir",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 2,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 4,
+   "Stoper": 3
+  },
+  "onerilen_pozisyon": "Bek",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "1649 dk, 1 asist, düşük kart; dengeli bek profili."
+ },
+ {
+  "oyuncu": "Léo Duarte",
+  "takim": "Başakşehir",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 2,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 3,
+   "Stoper": 6
+  },
+  "onerilen_pozisyon": "Stoper",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "2476 dk'da 1 sarı kart, %40 pas isabeti (nadir veri); çok disiplinli, tipik stoper."
+ },
+ {
+  "oyuncu": "Matchoi Djaló",
+  "takim": "Başakşehir",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 2,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "170 dakika, sınırlı örneklem."
+ },
+ {
+  "oyuncu": "Miguel Crespo",
+  "takim": "Başakşehir",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 3,
+   "Kanat": 5,
+   "Orta Saha (Oyun Kurucu)": 4,
+   "Orta Saha (Defansif)": 3,
+   "Bek": 2,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": true,
+  "not": "2166 dk'da 2 gol 4 asist, yüksek dribling (24/54); box-to-box orta saha ama katkı profili kanada yakın."
+ },
+ {
+  "oyuncu": "O. Ba",
+  "takim": "Başakşehir",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 2,
+   "Stoper": 3
+  },
+  "onerilen_pozisyon": "Stoper",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "1657 dk, %44 pas isabeti ama 8 sarı+1 kırmızı; disiplin sorunlu stoper."
+ },
+ {
+  "oyuncu": "O. Ergün",
+  "takim": "Başakşehir",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 3,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Orta Saha (Defansif)",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "970 dk, düşük hücum katkısı, orta kart sayısı; iş gücü orta saha."
+ },
+ {
+  "oyuncu": "O. Kemen",
+  "takim": "Başakşehir",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 3,
+   "Kanat": 8,
+   "Orta Saha (Oyun Kurucu)": 5,
+   "Orta Saha (Defansif)": 3,
+   "Bek": 3,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": true,
+  "not": "2487 dk'da 2 gol 8 asist, çok yüksek dribling (27/45); ligin en üretken kanat/ofansif orta saha oyuncularından."
+ },
+ {
+  "oyuncu": "S. Gürler",
+  "takim": "Başakşehir",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 3,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "648 dk'da 1 gol 1 asist, sınırlı örneklem."
+ },
+ {
+  "oyuncu": "U. Güneş",
+  "takim": "Başakşehir",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 3,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 2,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": true,
+  "not": "622 dk'da 1 asist, sınırlı örneklem ama dribling oranı iyi."
+ },
+ {
+  "oyuncu": "Y. Sarı",
+  "takim": "Başakşehir",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 4,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "936 dk'da 1 asist, iyi dribling (11/21); aynı hücum bloğu içi tercih."
+ },
+ {
+  "oyuncu": "Ö. Şahiner",
+  "takim": "Başakşehir",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 3,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 3,
+   "Bek": 2,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Orta Saha (Defansif)",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "1493 dk'da 1 gol 1 asist, 6 sarı kart; orta düzey ama disiplin notu düşük."
+ },
+ {
+  "oyuncu": "E. Topçu",
+  "takim": "Beşiktaş",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 2,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 4,
+   "Stoper": 3
+  },
+  "onerilen_pozisyon": "Bek",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "1829 dk'da 1 gol, orta dribling, 7 sarı kart; hücuma katılan bek profili."
+ },
+ {
+  "oyuncu": "E. Uzunhan",
+  "takim": "Beşiktaş",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Orta Saha (Defansif)",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "291 dakika, sınırlı örneklem, veri yok denecek kadar az."
+ },
+ {
+  "oyuncu": "F. Uduokhai",
+  "takim": "Beşiktaş",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 2,
+   "Stoper": 5
+  },
+  "onerilen_pozisyon": "Stoper",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "2172 dk'da %50 pas isabeti (mevcut veri içinde en yükseklerden), düşük kart (3); disiplinli, güvenilen stoper."
+ },
+ {
+  "oyuncu": "V. Černý",
+  "takim": "Beşiktaş",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 4,
+   "Kanat": 8,
+   "Orta Saha (Oyun Kurucu)": 3,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 2,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": true,
+  "not": "932 dk'da 6 gol 2 asist, yüksek dribling (26/46); klasik orta saha değil, üretken kanat profili net."
+ },
+ {
+  "oyuncu": "A. Ajeti",
+  "takim": "Bodrum FK",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 2,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 3,
+   "Stoper": 4
+  },
+  "onerilen_pozisyon": "Stoper",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "2529 dk, güvenilen oyuncu, orta düzey kart (6); pas verisi yok."
+ },
+ {
+  "oyuncu": "A. Aslan",
+  "takim": "Bodrum FK",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 3,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 3,
+   "Bek": 2,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Orta Saha (Defansif)",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "1209 dk'da 1 gol, düşük kart, dengeli iş gücü orta saha."
+ },
+ {
+  "oyuncu": "A. Aytemur",
+  "takim": "Bodrum FK",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 2,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 4,
+   "Stoper": 4
+  },
+  "onerilen_pozisyon": "Bek",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "2788 dk (tam sezon), 1 gol, disiplinli; pas verisi yok."
+ },
+ {
+  "oyuncu": "B. Çoban",
+  "takim": "Bodrum FK",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Forvet",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "60 dakika, veri yok."
+ },
+ {
+  "oyuncu": "C. Dumanlı",
+  "takim": "Bodrum FK",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Forvet",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "274 dakika, gol/asist yok, sınırlı örneklem."
+ },
+ {
+  "oyuncu": "C. Hérelle",
+  "takim": "Bodrum FK",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 2,
+   "Stoper": 3
+  },
+  "onerilen_pozisyon": "Stoper",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "793 dk, düşük kart, disiplinli; sınırlı örneklem."
+ },
+ {
+  "oyuncu": "C. Şen",
+  "takim": "Bodrum FK",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 4,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 6,
+   "Stoper": 3
+  },
+  "onerilen_pozisyon": "Bek",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "2518 dk'da 1 gol, iyi dribling (19/37); hücuma katılan modern bek."
+ },
+ {
+  "oyuncu": "E. Bardhi",
+  "takim": "Bodrum FK",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 3,
+   "Kanat": 7,
+   "Orta Saha (Oyun Kurucu)": 4,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 3,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": true,
+  "not": "1000 dk'da 1 gol 3 asist, yüksek dribling (21/31); yaratıcı kanat profili net."
+ },
+ {
+  "oyuncu": "E. Bilsel",
+  "takim": "Bodrum FK",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 3,
+   "Kanat": 6,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 2,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "1191 dk'da 2 asist, iyi dribling (18/36); forvet/kanat aynı hücum bloğu."
+ },
+ {
+  "oyuncu": "E. Değişmez",
+  "takim": "Bodrum FK",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Orta Saha (Defansif)",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "225 dakika, sınırlı örneklem."
+ },
+ {
+  "oyuncu": "E. Öğrüce",
+  "takim": "Bodrum FK",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Forvet",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "72 dakika, veri yok."
+ },
+ {
+  "oyuncu": "Fredy",
+  "takim": "Bodrum FK",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 3,
+   "Kanat": 8,
+   "Orta Saha (Oyun Kurucu)": 4,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 3,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": true,
+  "not": "2767 dk'da 4 gol 1 asist, çok yüksek dribling hacmi (35/69); tam sezon oynayan üretken kanat oyuncusu."
+ },
+ {
+  "oyuncu": "G. Bayrakdar",
+  "takim": "Bodrum FK",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 6,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 2,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "1541 dk, gol/asist yok ama yüksek dribling hacmi (18/50); forvet/kanat aynı hücum bloğu."
+ },
+ {
+  "oyuncu": "G. Obekpa",
+  "takim": "Bodrum FK",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Orta Saha (Defansif)",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "96 dakika, veri yok."
+ },
+ {
+  "oyuncu": "G. Puşcaş",
+  "takim": "Bodrum FK",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 7,
+   "Kanat": 5,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Forvet",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "1890 dk'da 8 gol, düşük kart, verimli klasik santrfor."
+ },
+ {
+  "oyuncu": "H. Osman",
+  "takim": "Bodrum FK",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 2,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "104 dakika, sınırlı örneklem."
+ },
+ {
+  "oyuncu": "J. Okita",
+  "takim": "Bodrum FK",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 4,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "1018 dk, gol/asist yok, orta dribling; sınırlı örneklem."
+ },
+ {
+  "oyuncu": "K. Özer",
+  "takim": "Bodrum FK",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 2,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Forvet",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "96 dakika, veri yok."
+ },
+ {
+  "oyuncu": "M. Mohammed",
+  "takim": "Bodrum FK",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 6,
+   "Orta Saha (Oyun Kurucu)": 3,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 3,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": true,
+  "not": "1949 dk'da 4 asist, iyi dribling (16/24); yaratıcı kanat profili."
+ },
+ {
+  "oyuncu": "O. Čelůstka",
+  "takim": "Bodrum FK",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 2,
+   "Stoper": 4
+  },
+  "onerilen_pozisyon": "Stoper",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "1863 dk, orta kart (5); pas verisi yok."
+ },
+ {
+  "oyuncu": "Pedro Brazão",
+  "takim": "Bodrum FK",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 6,
+   "Orta Saha (Oyun Kurucu)": 4,
+   "Orta Saha (Defansif)": 3,
+   "Bek": 2,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": true,
+  "not": "940 dk'da 1 gol, çok yüksek dribling (34/62), düşük kart; teknik kanat/hücumcu orta saha."
+ },
+ {
+  "oyuncu": "S. Yalçın",
+  "takim": "Bodrum FK",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 2,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Orta Saha (Defansif)",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "474 dakika, sınırlı örneklem."
+ },
+ {
+  "oyuncu": "S. Özdamar",
+  "takim": "Bodrum FK",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 2
+  },
+  "onerilen_pozisyon": "Stoper",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "44 dakika, veri yok."
+ },
+ {
+  "oyuncu": "T. Antalyalı",
+  "takim": "Bodrum FK",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 4,
+   "Orta Saha (Oyun Kurucu)": 3,
+   "Orta Saha (Defansif)": 3,
+   "Bek": 2,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": true,
+  "not": "1857 dk'da 1 gol 1 asist, iyi dribling (13/23); ofansif orta saha/kanat karışımı."
+ },
+ {
+  "oyuncu": "T. Seferi",
+  "takim": "Bodrum FK",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 4,
+   "Kanat": 7,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 2,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": true,
+  "not": "1982 dk'da 3 gol 1 asist, yüksek dribling (21/40); geniş oynayan hücumcu, kanat profili baskın."
+ },
+ {
+  "oyuncu": "Yusuf Sertkaya",
+  "takim": "Bodrum FK",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Orta Saha (Oyun Kurucu)",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "3 dakika, veri yok."
+ },
+ {
+  "oyuncu": "Z. Dimitrov",
+  "takim": "Bodrum FK",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 3,
+   "Kanat": 8,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 2,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "1513 dk'da 2 gol 2 asist, çok yüksek dribling (36/73); forvet/kanat aynı hücum bloğu."
+ },
+ {
+  "oyuncu": "Ü. Ergün",
+  "takim": "Bodrum FK",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 3,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 4,
+   "Stoper": 2
+  },
+  "onerilen_pozisyon": "Bek",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "1618 dk'da 1 asist, orta dribling; dengeli bek."
+ },
+ {
+  "oyuncu": "A. Kutucu",
+  "takim": "Eyüpspor",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 6,
+   "Kanat": 8,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 2,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "1472 dk'da 8 gol 6 asist, yüksek dribling; forvet/kanat aynı hücum bloğu, çok üretken."
+ },
+ {
+  "oyuncu": "C. Erkin",
+  "takim": "Eyüpspor",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 6,
+   "Orta Saha (Oyun Kurucu)": 3,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 7,
+   "Stoper": 2
+  },
+  "onerilen_pozisyon": "Bek",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "1513 dk'da 5 asist, iyi dribling (14/24); çok üretken hücuma katılan bek."
+ },
+ {
+  "oyuncu": "D. Toköz",
+  "takim": "Eyüpspor",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 2,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 3,
+   "Stoper": 3
+  },
+  "onerilen_pozisyon": "Bek",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "509 dakika, sınırlı örneklem."
+ },
+ {
+  "oyuncu": "E. Akbaba",
+  "takim": "Eyüpspor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 4,
+   "Kanat": 7,
+   "Orta Saha (Oyun Kurucu)": 3,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 2,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": true,
+  "not": "2217 dk'da 7 gol 2 asist, iyi dribling (18/36); ofansif orta saha/kanat karışımı, gol üretkenliği baskın."
+ },
+ {
+  "oyuncu": "E. Mor",
+  "takim": "Eyüpspor",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 3,
+   "Kanat": 8,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 2,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "1037 dk'da 1 gol 4 asist, çok yüksek dribling (31/50); forvet/kanat aynı hücum bloğu, tipik kanat."
+ },
+ {
+  "oyuncu": "Erdem Çalık",
+  "takim": "Eyüpspor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Orta Saha (Oyun Kurucu)",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "9 dakika, veri yok."
+ },
+ {
+  "oyuncu": "F. Midtsjø",
+  "takim": "Eyüpspor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 3,
+   "Orta Saha (Oyun Kurucu)": 3,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 2,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Orta Saha (Oyun Kurucu)",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "771 dk'da 2 asist, sınırlı örneklem, pas verisi yok."
+ },
+ {
+  "oyuncu": "G. Bruno",
+  "takim": "Eyüpspor",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 3,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "385 dakika, sınırlı örneklem."
+ },
+ {
+  "oyuncu": "H. Akbunar",
+  "takim": "Eyüpspor",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 3,
+   "Kanat": 6,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 2,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "1243 dk'da 3 gol 2 asist, iyi dribling (14/35); forvet/kanat aynı hücum bloğu."
+ },
+ {
+  "oyuncu": "H. Akman",
+  "takim": "Eyüpspor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Orta Saha (Oyun Kurucu)",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "112 dakika, veri yok."
+ },
+ {
+  "oyuncu": "H. Maldar",
+  "takim": "Eyüpspor",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 2,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "172 dakika, sınırlı örneklem."
+ },
+ {
+  "oyuncu": "J. Shelvey",
+  "takim": "Eyüpspor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Orta Saha (Oyun Kurucu)",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "202 dakika, sınırlı örneklem, pas verisi yok."
+ },
+ {
+  "oyuncu": "L. Dubois",
+  "takim": "Eyüpspor",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 2,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 3,
+   "Stoper": 3
+  },
+  "onerilen_pozisyon": "Bek",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "756 dk, temiz kart, sınırlı örneklem."
+ },
+ {
+  "oyuncu": "Luccas Claro",
+  "takim": "Eyüpspor",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 2,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 3,
+   "Stoper": 5
+  },
+  "onerilen_pozisyon": "Stoper",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "2971 dk (tam sezon), %45 pas isabeti (nadir veri), 8 sarı kart; güvenilen ama orta düzey disiplinli stoper."
+ },
+ {
+  "oyuncu": "M. Kabasakal",
+  "takim": "Eyüpspor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 5,
+   "Orta Saha (Oyun Kurucu)": 3,
+   "Orta Saha (Defansif)": 3,
+   "Bek": 2,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": true,
+  "not": "2676 dk'da 2 asist, iyi dribling (17/32) ama 8 sarı kart; ofansif orta saha/kanat karışımı."
+ },
+ {
+  "oyuncu": "M. Thiam",
+  "takim": "Eyüpspor",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 9,
+   "Kanat": 6,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Forvet",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "2769 dk'da 15 gol, ligin en üretken santforlarından, çift forvette de güçlü aday."
+ },
+ {
+  "oyuncu": "P. Ampem",
+  "takim": "Eyüpspor",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 3,
+   "Kanat": 9,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 2,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": true,
+  "not": "2161 dk'da 4 gol, çok yüksek dribling hacmi (51/90, ligin en yükseklerinden); saf kanat profili, santrfor değil."
+ },
+ {
+  "oyuncu": "R. Yalçın",
+  "takim": "Eyüpspor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 3,
+   "Orta Saha (Oyun Kurucu)": 3,
+   "Orta Saha (Defansif)": 4,
+   "Bek": 2,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Orta Saha (Defansif)",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "2736 dk (tam sezon), %47 pas isabeti (nadir veri) ama 10 sarı+1 kırmızı; güvenilen fakat disiplinsiz box-to-box."
+ },
+ {
+  "oyuncu": "Rúben Vezo",
+  "takim": "Eyüpspor",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 2,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 3,
+   "Stoper": 4
+  },
+  "onerilen_pozisyon": "Stoper",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "1710 dk, düşük kart (2); pas verisi yok."
+ },
+ {
+  "oyuncu": "S. Gümüş",
+  "takim": "Eyüpspor",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Forvet",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "12 dakika, veri yok."
+ },
+ {
+  "oyuncu": "S. Sešlar",
+  "takim": "Eyüpspor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Orta Saha (Oyun Kurucu)",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "25 dakika, veri yok."
+ },
+ {
+  "oyuncu": "Samu Sáiz",
+  "takim": "Eyüpspor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 3,
+   "Kanat": 6,
+   "Orta Saha (Oyun Kurucu)": 4,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 2,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": true,
+  "not": "725 dk'da 3 gol 1 asist, iyi dribling (14/24) kısıtlı sürede yüksek verim; ofansif orta saha/kanat, gerçek numara 10 profiline yakın olabilir ama veriyle kanat ağır bastı."
+ },
+ {
+  "oyuncu": "T. Bingöl",
+  "takim": "Eyüpspor",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 3,
+   "Kanat": 6,
+   "Orta Saha (Oyun Kurucu)": 3,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 6,
+   "Stoper": 2
+  },
+  "onerilen_pozisyon": "Bek",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "1814 dk'da 5 gol 1 asist, iyi dribling; çok hücum yönlü bek."
+ },
+ {
+  "oyuncu": "T. Stepanenko",
+  "takim": "Eyüpspor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Orta Saha (Defansif)",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "375 dakika, sınırlı örneklem."
+ },
+ {
+  "oyuncu": "U. Bozok",
+  "takim": "Eyüpspor",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 3,
+   "Kanat": 4,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "666 dk'da 2 gol 1 asist, sınırlı örneklem."
+ },
+ {
+  "oyuncu": "U. Meraş",
+  "takim": "Eyüpspor",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 5,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 6,
+   "Stoper": 2
+  },
+  "onerilen_pozisyon": "Bek",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "1907 dk'da 1 gol, yüksek dribling (18/37); üretken hücum yönlü bek."
+ },
+ {
+  "oyuncu": "Y. Kayan",
+  "takim": "Eyüpspor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 5,
+   "Orta Saha (Oyun Kurucu)": 3,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 2,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": true,
+  "not": "1144 dk, gol/asist yok ama iyi dribling (20/38); kanat hareketliliği öne çıkıyor."
+ },
+ {
+  "oyuncu": "C. Tosun",
+  "takim": "Fenerbahçe",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Forvet",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "166 dakika, sınırlı örneklem, sakatlık/rotasyon dönemi olabilir."
+ },
+ {
+  "oyuncu": "K. Akyazı",
+  "takim": "Fenerbahçe",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Forvet",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "48 dakika, veri yok."
+ },
+ {
+  "oyuncu": "M. Škriniar",
+  "takim": "Fenerbahçe",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 3,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 2,
+   "Stoper": 6
+  },
+  "onerilen_pozisyon": "Stoper",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "1440 dk'da 3 gol, %56 pas isabeti (mevcut veri içinde en yüksek), düşük kart (2); disiplinli, klasik lider stoper profili."
+ },
+ {
+  "oyuncu": "O. Aydın",
+  "takim": "Fenerbahçe",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 5,
+   "Kanat": 8,
+   "Orta Saha (Oyun Kurucu)": 3,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 2,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": true,
+  "not": "1589 dk'da 7 gol 3 asist, iyi dribling (15/28), düşük kart; çok üretken kanat/ikinci forvet profili."
+ },
+ {
+  "oyuncu": "Talisca",
+  "takim": "Fenerbahçe",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 6,
+   "Kanat": 7,
+   "Orta Saha (Oyun Kurucu)": 3,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": true,
+  "not": "1034 dk'da 9 gol 1 asist, yüksek gol oranı; klasik derin orta saha değil, ofansif hücumcu/kanat profili."
+ },
+ {
+  "oyuncu": "A. Bardakcı",
+  "takim": "Galatasaray",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 2,
+   "Orta Saha (Oyun Kurucu)": 3,
+   "Orta Saha (Defansif)": 3,
+   "Bek": 3,
+   "Stoper": 6
+  },
+  "onerilen_pozisyon": "Stoper",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "2757 dk (tam sezon), 3 gol 2 asist, %43 pas isabeti (nadir veri), düşük kart (4); güvenilen ve dengeli stoper."
+ },
+ {
+  "oyuncu": "A. Kutucu",
+  "takim": "Galatasaray",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 6,
+   "Kanat": 8,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 2,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "1472 dk'da 8 gol 6 asist, yüksek dribling; forvet/kanat aynı hücum bloğu, çift forvet/kanat rotasyonunda güçlü."
+ },
+ {
+  "oyuncu": "A. Ünyay",
+  "takim": "Galatasaray",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Stoper",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "1 dakika, veri yok."
+ },
+ {
+  "oyuncu": "B. Kutlu",
+  "takim": "Galatasaray",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 5,
+   "Orta Saha (Oyun Kurucu)": 3,
+   "Orta Saha (Defansif)": 3,
+   "Bek": 2,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": true,
+  "not": "864 dk'da 1 asist, iyi dribling (12/24), düşük kart; hareketli kanat/ofansif orta saha profili."
+ },
+ {
+  "oyuncu": "B. Yılmaz",
+  "takim": "Galatasaray",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 8,
+   "Kanat": 9,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 2,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "2609 dk'da 12 gol 3 asist, ligin en yüksek dribling hacimlerinden (46/116); santrfor/kanat forvet ikili rolde çok üretken, çift forvet uyumuna aday."
+ },
+ {
+  "oyuncu": "Berat Luş",
+  "takim": "Galatasaray",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Forvet",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "12 dakika, veri yok."
+ },
+ {
+  "oyuncu": "D. Mertens",
+  "takim": "Galatasaray",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 3,
+   "Orta Saha (Oyun Kurucu)": 3,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "Sadece 45 dakika, %100 pas isabeti tek maçlık örneklem, anlamlı genelleme yapılamaz."
+ },
+ {
+  "oyuncu": "E. Akman",
+  "takim": "Galatasaray",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Orta Saha (Oyun Kurucu)",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "28 dakika, veri yok."
+ },
+ {
+  "oyuncu": "E. Elmalı",
+  "takim": "Galatasaray",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 3,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 4,
+   "Stoper": 2
+  },
+  "onerilen_pozisyon": "Bek",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "870 dk, orta dribling (7/10), düşük kart; genç, hücuma katılan bek profili."
+ },
+ {
+  "oyuncu": "H. Dervişoğlu",
+  "takim": "Galatasaray",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 4,
+   "Kanat": 8,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 2,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "1583 dk'da 3 gol 3 asist, çok yüksek dribling (37/77); forvet/kanat aynı hücum bloğu, geniş oynayan hücumcu."
+ },
+ {
+  "oyuncu": "I. Jakobs",
+  "takim": "Galatasaray",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 2,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 5,
+   "Stoper": 2
+  },
+  "onerilen_pozisyon": "Bek",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "1189 dk'da 2 asist, düşük kart; dengeli hücum katılımlı bek."
+ },
+ {
+  "oyuncu": "K. Aktürkoğlu",
+  "takim": "Galatasaray",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 5,
+   "Kanat": 8,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 2,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "174 dk'da 2 gol 2 asist, çok verimli katkı oranı ama küçük örneklem (sakatlık/rotasyon olabilir); klasik kanat profili."
+ },
+ {
+  "oyuncu": "K. Ayhan",
+  "takim": "Galatasaray",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 3,
+   "Orta Saha (Oyun Kurucu)": 3,
+   "Orta Saha (Defansif)": 3,
+   "Bek": 3,
+   "Stoper": 5
+  },
+  "onerilen_pozisyon": "Stoper",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "1649 dk'da 1 gol 3 asist, dengeli katkı; hücuma çıkabilen stoper."
+ },
+ {
+  "oyuncu": "K. Demirbay",
+  "takim": "Galatasaray",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 2,
+   "Orta Saha (Oyun Kurucu)": 4,
+   "Orta Saha (Defansif)": 3,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Orta Saha (Oyun Kurucu)",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "585 dk'da 1 asist, düşük kart, sınırlı örneklem; oyun kurucu tipte ama pas isabeti verisi yok."
+ },
+ {
+  "oyuncu": "M. Lemina",
+  "takim": "Galatasaray",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 4,
+   "Orta Saha (Oyun Kurucu)": 3,
+   "Orta Saha (Defansif)": 4,
+   "Bek": 2,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Orta Saha (Defansif)",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "801 dk'da 1 gol 2 asist, düşük kart, box-to-box profil; pas verisi yok."
+ },
+ {
+  "oyuncu": "R. Sallai",
+  "takim": "Galatasaray",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 3,
+   "Kanat": 6,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 4,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": true,
+  "not": "1635 dk'da 2 gol 1 asist, iyi dribling (10/25) ama çok yüksek kart (10); aslen kanat/hücumcu bek, defans etiketi API'nin kaba pozisyon sınıflandırmasından kaynaklanıyor."
+ },
+ {
+  "oyuncu": "V. Osimhen",
+  "takim": "Galatasaray",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 10,
+   "Kanat": 6,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Forvet",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "2292 dk'da 26 gol 5 asist, ligin açık ara en üretken santforu; klasik dokuz numara, çift forvette de referans oyuncu."
+ },
+ {
+  "oyuncu": "A. Husic",
+  "takim": "Gaziantep FK",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 2,
+   "Stoper": 3
+  },
+  "onerilen_pozisyon": "Stoper",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "902 dk, orta kart (5); pas verisi yok."
+ },
+ {
+  "oyuncu": "A. Maxim",
+  "takim": "Gaziantep FK",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 4,
+   "Kanat": 7,
+   "Orta Saha (Oyun Kurucu)": 4,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 2,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": true,
+  "not": "2544 dk'da 7 gol 5 asist, iyi dribling (19/33); tam sezon üretken kanat/ofansif orta saha."
+ },
+ {
+  "oyuncu": "Ali Osman Kalın",
+  "takim": "Gaziantep FK",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Forvet",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "33 dakika, veri yok."
+ },
+ {
+  "oyuncu": "B. Ndiaye",
+  "takim": "Gaziantep FK",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 5,
+   "Orta Saha (Oyun Kurucu)": 3,
+   "Orta Saha (Defansif)": 3,
+   "Bek": 2,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": true,
+  "not": "2340 dk'da 1 gol 2 asist, iyi dribling (18/26) ama 10 sarı kart yüksek; ofansif orta saha/kanat karışımı."
+ },
+ {
+  "oyuncu": "Bruno Viana",
+  "takim": "Gaziantep FK",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 2,
+   "Stoper": 3
+  },
+  "onerilen_pozisyon": "Stoper",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "2373 dk, 9 sarı+3 kırmızı kart çok yüksek disiplin sorunu; pas verisi yok."
+ },
+ {
+  "oyuncu": "C. Lungoyi",
+  "takim": "Gaziantep FK",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 3,
+   "Kanat": 7,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 2,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "1846 dk'da 2 gol, çok yüksek dribling hacmi (32/86), 8 sarı kart; forvet/kanat aynı hücum bloğu, saf kanat profili."
+ },
+ {
+  "oyuncu": "C. Mandouki",
+  "takim": "Gaziantep FK",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 3,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 2,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": true,
+  "not": "735 dk, gol/asist yok, sınırlı örneklem."
+ },
+ {
+  "oyuncu": "D. Okereke",
+  "takim": "Gaziantep FK",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 7,
+   "Kanat": 6,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Forvet",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "2032 dk'da 8 gol 3 asist, klasik verimli santrfor."
+ },
+ {
+  "oyuncu": "D. Sorescu",
+  "takim": "Gaziantep FK",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 4,
+   "Kanat": 8,
+   "Orta Saha (Oyun Kurucu)": 4,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 3,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": true,
+  "not": "2670 dk (tam sezon) 5 gol 6 asist, çok yüksek dribling (37/75); ligin en üretken kanat/ofansif orta saha oyuncularından."
+ },
+ {
+  "oyuncu": "E. Boateng",
+  "takim": "Gaziantep FK",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 4,
+   "Kanat": 5,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "889 dk'da 4 gol 1 asist, iyi gol oranı; forvet/kanat aynı hücum bloğu."
+ },
+ {
+  "oyuncu": "E. Ersoy",
+  "takim": "Gaziantep FK",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 2,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 3,
+   "Stoper": 2
+  },
+  "onerilen_pozisyon": "Bek",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "902 dk'da 1 gol, sınırlı örneklem."
+ },
+ {
+  "oyuncu": "E. Taşdemir",
+  "takim": "Gaziantep FK",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 3,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 4,
+   "Stoper": 2
+  },
+  "onerilen_pozisyon": "Bek",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "613 dk'da 1 gol 1 asist, sınırlı örneklem ama iyi verim."
+ },
+ {
+  "oyuncu": "F. Soyalp",
+  "takim": "Gaziantep FK",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 2,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 2,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Orta Saha (Oyun Kurucu)",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "509 dk'da 2 gol 1 asist, sınırlı örneklem."
+ },
+ {
+  "oyuncu": "G. Stephen",
+  "takim": "Gaziantep FK",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 2
+  },
+  "onerilen_pozisyon": "Stoper",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "115 dakika, veri yetersiz."
+ },
+ {
+  "oyuncu": "H. Dervişoğlu",
+  "takim": "Gaziantep FK",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 4,
+   "Kanat": 8,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 2,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "1583 dk'da 3 gol 3 asist, çok yüksek dribling (37/77); forvet/kanat aynı hücum bloğu."
+ },
+ {
+  "oyuncu": "K. Kozłowski",
+  "takim": "Gaziantep FK",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 4,
+   "Kanat": 8,
+   "Orta Saha (Oyun Kurucu)": 3,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 2,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": true,
+  "not": "2042 dk'da 4 gol 4 asist, çok yüksek dribling (38/74) ama 10 sarı+1 kırmızı; net kanat profili, disiplin zayıf."
+ },
+ {
+  "oyuncu": "M. Cihan",
+  "takim": "Gaziantep FK",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 2,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Orta Saha (Oyun Kurucu)",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "127 dakika, veri yetersiz."
+ },
+ {
+  "oyuncu": "M. Eskihellaç",
+  "takim": "Gaziantep FK",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 6,
+   "Orta Saha (Oyun Kurucu)": 3,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 2,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": true,
+  "not": "1262 dk'da 1 asist, çok yüksek dribling (32/64); kanat profili net."
+ },
+ {
+  "oyuncu": "M. Gümüşkaya",
+  "takim": "Gaziantep FK",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Orta Saha (Oyun Kurucu)",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "41 dakika, veri yok."
+ },
+ {
+  "oyuncu": "Nevzat Gezer",
+  "takim": "Gaziantep FK",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Orta Saha (Oyun Kurucu)",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "8 dakika, veri yok."
+ },
+ {
+  "oyuncu": "O. Özçiçek",
+  "takim": "Gaziantep FK",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 4,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 2,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": true,
+  "not": "1105 dk'da 1 asist, orta dribling (10/24); kanat hareketliliği öne çıkıyor."
+ },
+ {
+  "oyuncu": "Q. Daubin",
+  "takim": "Gaziantep FK",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 2,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 3,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Orta Saha (Defansif)",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "792 dk, 4 sarı+1 kırmızı, agresif oyun tarzı; disiplin notu düşük ama profil iş gücü orta sahaya yakın."
+ },
+ {
+  "oyuncu": "S. Güler",
+  "takim": "Gaziantep FK",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 2,
+   "Orta Saha (Oyun Kurucu)": 3,
+   "Orta Saha (Defansif)": 3,
+   "Bek": 5,
+   "Stoper": 4
+  },
+  "onerilen_pozisyon": "Bek",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "1800 dk, 2 gol, %40 pas isabeti (nadir veri), yüksek kart (6); hücuma katılan bek."
+ },
+ {
+  "oyuncu": "S. M&apos;Bakata",
+  "takim": "Gaziantep FK",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 4,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 5,
+   "Stoper": 3
+  },
+  "onerilen_pozisyon": "Bek",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "1350 dk, gol/asist yok ama iyi dribling (7/13), sıfır sarı kart; temiz disiplinli, hücuma katılan bek."
+ },
+ {
+  "oyuncu": "Çagan Tas",
+  "takim": "Gaziantep FK",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Forvet",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "8 dakika, veri yok."
+ },
+ {
+  "oyuncu": "Ö. Artan",
+  "takim": "Gaziantep FK",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 2,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 3,
+   "Stoper": 3
+  },
+  "onerilen_pozisyon": "Bek",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "615 dk, sınırlı örneklem, düşük kart."
+ },
+ {
+  "oyuncu": "İ. Karakaş",
+  "takim": "Gaziantep FK",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 2,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "31 dakika, veri yok."
+ },
+ {
+  "oyuncu": "A. Dennis",
+  "takim": "Göztepe",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 7,
+   "Orta Saha (Oyun Kurucu)": 3,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 2,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": true,
+  "not": "2671 dk (tam sezon) 2 asist, çok yüksek dribling (38/64) ama 9 sarı+1 kırmızı; net kanat profili, disiplin zayıf."
+ },
+ {
+  "oyuncu": "A. Kurtulan",
+  "takim": "Göztepe",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 4,
+   "Kanat": 8,
+   "Orta Saha (Oyun Kurucu)": 4,
+   "Orta Saha (Defansif)": 3,
+   "Bek": 4,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": true,
+  "not": "2250 dk'da 1 gol 3 asist, yüksek dribling hacmi; gol üretkenliği zayıf ama kanat becerileri güçlü."
+ },
+ {
+  "oyuncu": "D. Erdoğan",
+  "takim": "Göztepe",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 3,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 2,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": true,
+  "not": "682 dk'da 1 gol, sınırlı örneklem."
+ },
+ {
+  "oyuncu": "Djalma Silva",
+  "takim": "Göztepe",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 6,
+   "Orta Saha (Oyun Kurucu)": 3,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 6,
+   "Stoper": 2
+  },
+  "onerilen_pozisyon": "Bek",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "1858 dk'da 1 gol 2 asist, yüksek dribling (27/62); çok üretken hücuma katılan bek."
+ },
+ {
+  "oyuncu": "Emersonn",
+  "takim": "Göztepe",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 3,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "461 dk'da 1 gol, sınırlı örneklem."
+ },
+ {
+  "oyuncu": "F. Bayır",
+  "takim": "Göztepe",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 2,
+   "Stoper": 2
+  },
+  "onerilen_pozisyon": "Orta Saha (Oyun Kurucu)",
+  "pozisyon_uyumsuzlugu": true,
+  "not": "230 dk, %43 pas isabeti tek göstergesi (nadir veri); örneklem çok küçük, güvenilirlik düşük."
+ },
+ {
+  "oyuncu": "Héliton",
+  "takim": "Göztepe",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 3,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 3,
+   "Stoper": 4
+  },
+  "onerilen_pozisyon": "Stoper",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "2926 dk (tam sezon) 1 gol, yüksek kart (7); güvenilen düzenli stoper."
+ },
+ {
+  "oyuncu": "Juan",
+  "takim": "Göztepe",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 6,
+   "Kanat": 7,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 2,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "1659 dk'da 7 gol 3 asist, iyi dribling; forvet/kanat aynı hücum bloğu, çift forvet uyumu da güçlü."
+ },
+ {
+  "oyuncu": "K. Günter",
+  "takim": "Göztepe",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 2,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 3,
+   "Stoper": 4
+  },
+  "onerilen_pozisyon": "Stoper",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "1752 dk'da 2 gol, 5 sarı+1 kırmızı; orta disiplinli stoper."
+ },
+ {
+  "oyuncu": "K. Matsuki",
+  "takim": "Göztepe",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 3,
+   "Kanat": 6,
+   "Orta Saha (Oyun Kurucu)": 3,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 2,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": true,
+  "not": "1024 dk'da 2 gol 4 asist, iyi verim oranı; ofansif orta saha/kanat karışımı, kanat becerileri öne çıkıyor."
+ },
+ {
+  "oyuncu": "L. Nielsen",
+  "takim": "Göztepe",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 5,
+   "Orta Saha (Oyun Kurucu)": 3,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 6,
+   "Stoper": 2
+  },
+  "onerilen_pozisyon": "Bek",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "1773 dk'da 1 gol 3 asist, iyi dribling; çok üretken hücuma katılan bek."
+ },
+ {
+  "oyuncu": "M. Bokele",
+  "takim": "Göztepe",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 2,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 3,
+   "Stoper": 4
+  },
+  "onerilen_pozisyon": "Stoper",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "2491 dk'da 1 gol, orta kart (6); güvenilen stoper."
+ },
+ {
+  "oyuncu": "N. Dismas",
+  "takim": "Göztepe",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 3,
+   "Kanat": 3,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 3,
+   "Stoper": 5
+  },
+  "onerilen_pozisyon": "Stoper",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "1531 dk'da 4 gol - stoper için yüksek gol katkısı, ama genel profil hâlâ savunma ağırlıklı; set-piece tehdidi olabilir."
+ },
+ {
+  "oyuncu": "O. Bayrak",
+  "takim": "Göztepe",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 4,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 5,
+   "Stoper": 2
+  },
+  "onerilen_pozisyon": "Bek",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "1656 dk, gol/asist yok ama iyi dribling (12/25), 4 sarı+1 kırmızı; hücuma katılan bek."
+ },
+ {
+  "oyuncu": "T. Altıkardeş",
+  "takim": "Göztepe",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 4,
+   "Orta Saha (Oyun Kurucu)": 3,
+   "Orta Saha (Defansif)": 3,
+   "Bek": 2,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": true,
+  "not": "1419 dk'da 2 gol 1 asist, orta dribling; kanat/ofansif orta saha karışımı."
+ },
+ {
+  "oyuncu": "Victor Hugo",
+  "takim": "Göztepe",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 5,
+   "Orta Saha (Oyun Kurucu)": 3,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 2,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": true,
+  "not": "1014 dk'da 2 gol, iyi dribling (13/31); kanat hareketliliği öne çıkıyor."
+ },
+ {
+  "oyuncu": "İ. Köybaşı",
+  "takim": "Göztepe",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 4,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 5,
+   "Stoper": 2
+  },
+  "onerilen_pozisyon": "Bek",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "844 dk'da 2 gol, orta dribling; hücuma katılan bek."
+ },
+ {
+  "oyuncu": "İ. Malak",
+  "takim": "Göztepe",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Orta Saha (Oyun Kurucu)",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "1 dakika, veri yok."
+ },
+ {
+  "oyuncu": "A. Parmak",
+  "takim": "Hatayspor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 5,
+   "Orta Saha (Oyun Kurucu)": 3,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 2,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": true,
+  "not": "1767 dk'da 2 gol 1 asist, iyi dribling (16/25); kanat hareketliliği öne çıkıyor."
+ },
+ {
+  "oyuncu": "A. Yıldız",
+  "takim": "Hatayspor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Orta Saha (Oyun Kurucu)",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "11 dakika, veri yok."
+ },
+ {
+  "oyuncu": "Armin Hodžić II",
+  "takim": "Hatayspor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Orta Saha (Oyun Kurucu)",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "83 dakika, veri yok."
+ },
+ {
+  "oyuncu": "B. Boutobba",
+  "takim": "Hatayspor",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 8,
+   "Kanat": 9,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "1802 dk'da 11 gol 2 asist, çok yüksek dribling (40/88), düşük kart; ligin en dengeli forvet/kanat oyuncularından."
+ },
+ {
+  "oyuncu": "B. Sarka",
+  "takim": "Hatayspor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Orta Saha (Oyun Kurucu)",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "38 dakika, veri yok."
+ },
+ {
+  "oyuncu": "B. Yılmaz",
+  "takim": "Hatayspor",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 2,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 4,
+   "Stoper": 2
+  },
+  "onerilen_pozisyon": "Bek",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "1701 dk'da 1 gol, çok yüksek kart (10); hücum katkısı olan ama disiplinsiz bek."
+ },
+ {
+  "oyuncu": "C. Demir",
+  "takim": "Hatayspor",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 2,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 3,
+   "Stoper": 2
+  },
+  "onerilen_pozisyon": "Bek",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "897 dk'da 1 asist, sınırlı örneklem."
+ },
+ {
+  "oyuncu": "C. Strandberg",
+  "takim": "Hatayspor",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 4,
+   "Kanat": 3,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Forvet",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "1274 dk'da 4 gol, düşük kart; klasik santrfor katkısı."
+ },
+ {
+  "oyuncu": "Deniz Aksoy",
+  "takim": "Hatayspor",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Forvet",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "37 dakika, veri yok."
+ },
+ {
+  "oyuncu": "Ersin Aydemir",
+  "takim": "Hatayspor",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Forvet",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "9 dakika, veri yok."
+ },
+ {
+  "oyuncu": "F. Bamgboye",
+  "takim": "Hatayspor",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 5,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "1523 dk'da 2 gol, çok yüksek dribling hacmi (13/55, düşük başarı oranı ama çok deneme), yüksek kart (7); forvet/kanat aynı hücum bloğu."
+ },
+ {
+  "oyuncu": "F. Calvo",
+  "takim": "Hatayspor",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 2
+  },
+  "onerilen_pozisyon": "Stoper",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "90 dakika, veri yok."
+ },
+ {
+  "oyuncu": "G. Kilama",
+  "takim": "Hatayspor",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 3,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 4,
+   "Stoper": 3
+  },
+  "onerilen_pozisyon": "Bek",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "2696 dk (tam sezon) 1 gol 1 asist, 6 sarı+1 kırmızı; hücuma katılan ama disiplinsiz bek."
+ },
+ {
+  "oyuncu": "G. Sağlam",
+  "takim": "Hatayspor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 3,
+   "Kanat": 8,
+   "Orta Saha (Oyun Kurucu)": 4,
+   "Orta Saha (Defansif)": 3,
+   "Bek": 3,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": true,
+  "not": "2392 dk (tam sezon) 4 gol 9 asist - ligin en yüksek asist üretenlerinden; klasik kreatif kanat, çift santrfor için ideal servis kaynağı."
+ },
+ {
+  "oyuncu": "J. Okoronkwo",
+  "takim": "Hatayspor",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Forvet",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "63 dakika, veri yok."
+ },
+ {
+  "oyuncu": "Joelson Fernandes",
+  "takim": "Hatayspor",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 3,
+   "Kanat": 8,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 2,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "2273 dk (tam sezon) 3 gol 3 asist, çok yüksek dribling (27/82); forvet/kanat aynı hücum bloğu, saf kanat profili."
+ },
+ {
+  "oyuncu": "K. Alıcı",
+  "takim": "Hatayspor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 3,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 2,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": true,
+  "not": "973 dk'da 1 gol 1 asist, sınırlı örneklem."
+ },
+ {
+  "oyuncu": "L. Diack",
+  "takim": "Hatayspor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 4,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 3,
+   "Bek": 2,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Orta Saha (Defansif)",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "1635 dk'da 1 asist, orta dribling (10/18); box-to-box profil, pas verisi yok."
+ },
+ {
+  "oyuncu": "O. Matur",
+  "takim": "Hatayspor",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 2
+  },
+  "onerilen_pozisyon": "Stoper",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "13 dakika, veri yok."
+ },
+ {
+  "oyuncu": "Rui Pedro",
+  "takim": "Hatayspor",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 6,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 2,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "1197 dk'da 1 gol 3 asist, orta dribling; forvet/kanat aynı hücum bloğu."
+ },
+ {
+  "oyuncu": "S. Temel",
+  "takim": "Hatayspor",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 2
+  },
+  "onerilen_pozisyon": "Stoper",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "222 dakika, veri kısıtlı."
+ },
+ {
+  "oyuncu": "V. Aboubakar",
+  "takim": "Hatayspor",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 7,
+   "Kanat": 6,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Forvet",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "1974 dk'da 7 gol 2 asist, iyi dribling; deneyimli klasik santrfor, çift forvette fiziksel varlık sağlar."
+ },
+ {
+  "oyuncu": "Yigit Ali Buz",
+  "takim": "Hatayspor",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 2,
+   "Stoper": 2
+  },
+  "onerilen_pozisyon": "Bek",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "205 dakika, sınırlı örneklem."
+ },
+ {
+  "oyuncu": "İ. Zobu",
+  "takim": "Hatayspor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Orta Saha (Oyun Kurucu)",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "1 dakika, veri yok."
+ },
+ {
+  "oyuncu": "A. Kol",
+  "takim": "Kasımpaşa",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 4,
+   "Kanat": 9,
+   "Orta Saha (Oyun Kurucu)": 5,
+   "Orta Saha (Defansif)": 3,
+   "Bek": 4,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": true,
+  "not": "1723 dk'da 1 gol 5 asist, çok yüksek dribling (54/115); klasik santrfor değil, net kanat profili."
+ },
+ {
+  "oyuncu": "A. Müjde",
+  "takim": "Kasımpaşa",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Orta Saha (Oyun Kurucu)",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "1 dakika, veri yok."
+ },
+ {
+  "oyuncu": "Berk Can Yıldızlı",
+  "takim": "Kasımpaşa",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Forvet",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "17 dakika, veri yok."
+ },
+ {
+  "oyuncu": "E. Taşdemir",
+  "takim": "Kasımpaşa",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 3,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 4,
+   "Stoper": 2
+  },
+  "onerilen_pozisyon": "Bek",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "613 dk'da 1 gol 1 asist, sınırlı örneklem ama iyi verim."
+ },
+ {
+  "oyuncu": "E. Çetinkaya",
+  "takim": "Kasımpaşa",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 2,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "30 dakika, veri yok."
+ },
+ {
+  "oyuncu": "L. Sadiku",
+  "takim": "Kasımpaşa",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Orta Saha (Defansif)",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "450 dk, gol/asist yok, düşük katkı; sınırlı örneklem."
+ },
+ {
+  "oyuncu": "Sinan Alkaş",
+  "takim": "Kasımpaşa",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Forvet",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "27 dakika, veri yok."
+ },
+ {
+  "oyuncu": "T. Aydın",
+  "takim": "Kasımpaşa",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 2
+  },
+  "onerilen_pozisyon": "Stoper",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "323 dakika, sınırlı örneklem."
+ },
+ {
+  "oyuncu": "Y. Barası",
+  "takim": "Kasımpaşa",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 8,
+   "Kanat": 6,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 2,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Forvet",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "2196 dk'da 8 gol 2 asist, güçlü santrfor üretkenliği, kırmızı kart 1; çift forvet uyumuna aday."
+ },
+ {
+  "oyuncu": "Yusuf İnci",
+  "takim": "Kasımpaşa",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Orta Saha (Oyun Kurucu)",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "65 dakika, veri yok."
+ },
+ {
+  "oyuncu": "A. Burak",
+  "takim": "Kayserispor",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 4,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 6,
+   "Stoper": 2
+  },
+  "onerilen_pozisyon": "Bek",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "2585 dk'da 1 asist, iyi dribling (18/34), çok yüksek kart (10); hücuma katılan ama disiplinsiz bek."
+ },
+ {
+  "oyuncu": "A. Uzodimma",
+  "takim": "Kayserispor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Orta Saha (Oyun Kurucu)",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "86 dakika, veri yok."
+ },
+ {
+  "oyuncu": "Aylton Boa Morte",
+  "takim": "Kayserispor",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Forvet",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "15 dakika, veri yok."
+ },
+ {
+  "oyuncu": "B. Gezek",
+  "takim": "Kayserispor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Orta Saha (Oyun Kurucu)",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "90 dakika, tek maçlık veri, gol/asist/dribling verisi yok."
+ },
+ {
+  "oyuncu": "Batuhan Özgan",
+  "takim": "Kayserispor",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Stoper",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "14 dakika, veri yok."
+ },
+ {
+  "oyuncu": "Burak Efe Arslan",
+  "takim": "Kayserispor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Orta Saha (Oyun Kurucu)",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "26 dakika, veri yok."
+ },
+ {
+  "oyuncu": "D. Kolovetsios",
+  "takim": "Kayserispor",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 2
+  },
+  "onerilen_pozisyon": "Stoper",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "90 dakika, tek maçlık veri, temiz kart dışında bilgi yok."
+ },
+ {
+  "oyuncu": "E. Özbek",
+  "takim": "Kayserispor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Orta Saha (Oyun Kurucu)",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "90 dakika, tek maçlık veri, katkı yok."
+ },
+ {
+  "oyuncu": "F. Soyalp",
+  "takim": "Kayserispor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 2,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 2,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Orta Saha (Oyun Kurucu)",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "509 dk'da 2 gol 1 asist, sınırlı örneklem."
+ },
+ {
+  "oyuncu": "J. Attamah",
+  "takim": "Kayserispor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Orta Saha (Oyun Kurucu)",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "44 dakika, veri yok."
+ },
+ {
+  "oyuncu": "K. Cihan",
+  "takim": "Kayserispor",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Stoper",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "98 dakika, veri yok."
+ },
+ {
+  "oyuncu": "M. Bourabia",
+  "takim": "Kayserispor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 6,
+   "Orta Saha (Oyun Kurucu)": 4,
+   "Orta Saha (Defansif)": 3,
+   "Bek": 2,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": true,
+  "not": "2059 dk'da 1 gol 4 asist, çok yüksek dribling (27/50), 8 sarı kart; ofansif orta saha/kanat karışımı, kanat özellikleri baskın."
+ },
+ {
+  "oyuncu": "N. Korkmaz",
+  "takim": "Kayserispor",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Forvet",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "69 dakika, veri yok."
+ },
+ {
+  "oyuncu": "N. Özer",
+  "takim": "Kayserispor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Orta Saha (Oyun Kurucu)",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "21 dakika, veri yok."
+ },
+ {
+  "oyuncu": "R. Civelek",
+  "takim": "Kayserispor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Orta Saha (Oyun Kurucu)",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "90 dakika, tek maçlık veri, katkı yok."
+ },
+ {
+  "oyuncu": "S. Bahoken",
+  "takim": "Kayserispor",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 6,
+   "Kanat": 3,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Forvet",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "1015 dk'da 5 gol, iyi gol oranı, 2 kırmızı kart disiplinsizlik; klasik santrfor."
+ },
+ {
+  "oyuncu": "S. Denswil",
+  "takim": "Kayserispor",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 2,
+   "Stoper": 5
+  },
+  "onerilen_pozisyon": "Stoper",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "754 dk'da %44 pas isabeti (nadir veri), düşük kart (2); disiplinli stoper."
+ },
+ {
+  "oyuncu": "T. Sarıarslan",
+  "takim": "Kayserispor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 3,
+   "Orta Saha (Oyun Kurucu)": 3,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 2,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Orta Saha (Oyun Kurucu)",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "302 dk'da 2 gol 1 asist, sınırlı örneklem, iyi verim."
+ },
+ {
+  "oyuncu": "Y. Ackah",
+  "takim": "Kayserispor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Orta Saha (Oyun Kurucu)",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "90 dakika, tek maçlık veri, katkı yok."
+ },
+ {
+  "oyuncu": "Y. Aït Bennasser",
+  "takim": "Kayserispor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 3,
+   "Orta Saha (Oyun Kurucu)": 3,
+   "Orta Saha (Defansif)": 4,
+   "Bek": 2,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Orta Saha (Defansif)",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "2372 dk'da 1 gol 2 asist, dengeli katkı; box-to-box profil, pas verisi yok."
+ },
+ {
+  "oyuncu": "A. Kabak",
+  "takim": "Konyaspor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Orta Saha (Oyun Kurucu)",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "9 dakika, veri yok."
+ },
+ {
+  "oyuncu": "A. Ndao",
+  "takim": "Konyaspor",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 5,
+   "Kanat": 6,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "2106 dk'da 4 gol 1 asist, yüksek dribling (22/52); forvet/kanat aynı hücum bloğu."
+ },
+ {
+  "oyuncu": "A. Üresin",
+  "takim": "Konyaspor",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 2
+  },
+  "onerilen_pozisyon": "Stoper",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "90 dakika, tek maçlık veri."
+ },
+ {
+  "oyuncu": "B. Kramer",
+  "takim": "Konyaspor",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 7,
+   "Kanat": 4,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Forvet",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "1995 dk'da 9 gol 3 asist, iyi gol oranı, klasik santrfor, 8 sarı kart mücadeleci profili destekliyor."
+ },
+ {
+  "oyuncu": "D. Aleksić",
+  "takim": "Konyaspor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 3,
+   "Kanat": 5,
+   "Orta Saha (Oyun Kurucu)": 3,
+   "Orta Saha (Defansif)": 3,
+   "Bek": 2,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": true,
+  "not": "1622 dk'da 4 gol, iyi dribling (8/16); ofansif orta saha/kanat karışımı, gol katkısı öne çıkıyor."
+ },
+ {
+  "oyuncu": "E. Boateng",
+  "takim": "Konyaspor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Orta Saha (Defansif)",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "359 dk, 1 sarı+1 kırmızı; sınırlı örneklem."
+ },
+ {
+  "oyuncu": "E. Gedikli",
+  "takim": "Konyaspor",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Forvet",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "13 dakika, veri yok."
+ },
+ {
+  "oyuncu": "F. Damjanović",
+  "takim": "Konyaspor",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 2
+  },
+  "onerilen_pozisyon": "Stoper",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "157 dakika, sınırlı örneklem."
+ },
+ {
+  "oyuncu": "Guilherme",
+  "takim": "Konyaspor",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 6,
+   "Orta Saha (Oyun Kurucu)": 3,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 8,
+   "Stoper": 2
+  },
+  "onerilen_pozisyon": "Bek",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "3000 dk tam sezon oynadı, 8 asist ve iyi dribling (16/32); ligin en üretken beklerinden, düşük kart (3) disiplinli."
+ },
+ {
+  "oyuncu": "H. Keyta",
+  "takim": "Konyaspor",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 3,
+   "Kanat": 5,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "457 dk'da 1 gol, iyi dribling (16/28); sınırlı örneklem, forvet/kanat aynı hücum bloğu."
+ },
+ {
+  "oyuncu": "J. Ćalušić",
+  "takim": "Konyaspor",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 2
+  },
+  "onerilen_pozisyon": "Stoper",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "365 dakika, sınırlı örneklem."
+ },
+ {
+  "oyuncu": "K. Akyazı",
+  "takim": "Konyaspor",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Forvet",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "48 dakika, veri yok."
+ },
+ {
+  "oyuncu": "M. Bjørlo",
+  "takim": "Konyaspor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 2,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Orta Saha (Defansif)",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "320 dakika, sınırlı örneklem."
+ },
+ {
+  "oyuncu": "M. Bostan",
+  "takim": "Konyaspor",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Forvet",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "171 dakika, 1 kırmızı kart, sınırlı örneklem."
+ },
+ {
+  "oyuncu": "M. Jevtović",
+  "takim": "Konyaspor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 3,
+   "Kanat": 3,
+   "Orta Saha (Oyun Kurucu)": 3,
+   "Orta Saha (Defansif)": 3,
+   "Bek": 2,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Orta Saha (Oyun Kurucu)",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "2366 dk'da 3 gol 2 asist, 8 sarı kart; dengeli box-to-box, pas verisi yok."
+ },
+ {
+  "oyuncu": "M. Kaya",
+  "takim": "Konyaspor",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Stoper",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "8 dakika, veri yok."
+ },
+ {
+  "oyuncu": "M. İbrahimoğlu",
+  "takim": "Konyaspor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 6,
+   "Orta Saha (Oyun Kurucu)": 3,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 2,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": true,
+  "not": "1554 dk, gol/asist yok ama yüksek dribling (21/33), 8 sarı+1 kırmızı; kanat hareketliliği belirgin."
+ },
+ {
+  "oyuncu": "N. Boranijašević",
+  "takim": "Konyaspor",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 4,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 5,
+   "Stoper": 2
+  },
+  "onerilen_pozisyon": "Bek",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "1441 dk, gol/asist yok ama iyi dribling (10/16); hücuma katılan bek."
+ },
+ {
+  "oyuncu": "O. Ülgün",
+  "takim": "Konyaspor",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 3,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 5,
+   "Stoper": 2
+  },
+  "onerilen_pozisyon": "Bek",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "1568 dk'da 2 gol 3 asist, çok yüksek kart (9+1); üretken ama disiplinsiz bek."
+ },
+ {
+  "oyuncu": "Pedrinho",
+  "takim": "Konyaspor",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 4,
+   "Kanat": 8,
+   "Orta Saha (Oyun Kurucu)": 3,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 3,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": true,
+  "not": "2496 dk (tam sezon) 4 gol 3 asist, çok yüksek dribling (27/54); net kanat profili, santrfor tipi değil."
+ },
+ {
+  "oyuncu": "R. Bazoer",
+  "takim": "Konyaspor",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 2,
+   "Orta Saha (Oyun Kurucu)": 3,
+   "Orta Saha (Defansif)": 3,
+   "Bek": 4,
+   "Stoper": 3
+  },
+  "onerilen_pozisyon": "Bek",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "1924 dk'da 2 gol 2 asist, çok yüksek kart (8); orta saha/bek arası, hücuma katılan profil."
+ },
+ {
+  "oyuncu": "S. Çikalleshi",
+  "takim": "Konyaspor",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Forvet",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "12 dakika, veri yok."
+ },
+ {
+  "oyuncu": "T. Taşçı",
+  "takim": "Konyaspor",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 5,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 2,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "536 dk'da 1 gol 1 asist, iyi dribling (13/24); sınırlı örneklem, forvet/kanat aynı hücum bloğu."
+ },
+ {
+  "oyuncu": "U. Akyol",
+  "takim": "Konyaspor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Orta Saha (Defansif)",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "252 dakika, sınırlı örneklem."
+ },
+ {
+  "oyuncu": "U. Nayir",
+  "takim": "Konyaspor",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 5,
+   "Kanat": 3,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Forvet",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "1493 dk'da 6 gol, düşük dribling; klasik santrfor katkısı."
+ },
+ {
+  "oyuncu": "U. Yazğılı",
+  "takim": "Konyaspor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 2,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 3,
+   "Bek": 2,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Orta Saha (Defansif)",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "1978 dk'da 1 gol 1 asist, düşük kart (3); disiplinli iş gücü orta saha, pas verisi yok."
+ },
+ {
+  "oyuncu": "Y. Erdoğan",
+  "takim": "Konyaspor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 3,
+   "Kanat": 8,
+   "Orta Saha (Oyun Kurucu)": 4,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 3,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": true,
+  "not": "2330 dk'da 3 gol 7 asist, çok yüksek dribling (18/52); klasik kreatif kanat, servis kaynağı olarak çok değerli."
+ },
+ {
+  "oyuncu": "Y. Subaşı",
+  "takim": "Konyaspor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Orta Saha (Oyun Kurucu)",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "264 dakika, sınırlı örneklem."
+ },
+ {
+  "oyuncu": "A. Hadžiahmetović",
+  "takim": "Rizespor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 2,
+   "Orta Saha (Oyun Kurucu)": 3,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Orta Saha (Oyun Kurucu)",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "711 dk'da %40 pas isabeti (nadir veri), düşük kart; sınırlı örneklem."
+ },
+ {
+  "oyuncu": "A. Karapo",
+  "takim": "Rizespor",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 2
+  },
+  "onerilen_pozisyon": "Stoper",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "88 dakika, veri yok."
+ },
+ {
+  "oyuncu": "A. Mocsi",
+  "takim": "Rizespor",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 2,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 3,
+   "Stoper": 4
+  },
+  "onerilen_pozisyon": "Stoper",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "2829 dk (tam sezon) %44 pas isabeti (nadir veri), 7 sarı kart; güvenilen stoper."
+ },
+ {
+  "oyuncu": "A. Yaşar",
+  "takim": "Rizespor",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Stoper",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "232 dakika, sınırlı örneklem."
+ },
+ {
+  "oyuncu": "A. Ömür",
+  "takim": "Rizespor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Orta Saha (Oyun Kurucu)",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "238 dakika, veri yok."
+ },
+ {
+  "oyuncu": "B. Keser",
+  "takim": "Rizespor",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 2,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "59 dakika, veri yok."
+ },
+ {
+  "oyuncu": "B. Özcan",
+  "takim": "Rizespor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 2,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "572 dakika, sınırlı örneklem."
+ },
+ {
+  "oyuncu": "C. Højer",
+  "takim": "Rizespor",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 6,
+   "Orta Saha (Oyun Kurucu)": 3,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 8,
+   "Stoper": 2
+  },
+  "onerilen_pozisyon": "Bek",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "2042 dk'da 1 gol 6 asist, iyi dribling; ligin en üretken beklerinden."
+ },
+ {
+  "oyuncu": "D. Akintola",
+  "takim": "Rizespor",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 6,
+   "Kanat": 9,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 2,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "2170 dk'da 3 gol 5 asist, çok yüksek dribling (44/78, ligin en yükseklerinden); saf kanat profili, forvet ile aynı hücum bloğu."
+ },
+ {
+  "oyuncu": "E. Bulut",
+  "takim": "Rizespor",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 3,
+   "Kanat": 5,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "536 dk'da 2 gol 1 asist, orta dribling; forvet/kanat aynı hücum bloğu."
+ },
+ {
+  "oyuncu": "E. Korkmaz",
+  "takim": "Rizespor",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Stoper",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "86 dakika, veri yok."
+ },
+ {
+  "oyuncu": "G. Papanikolaou",
+  "takim": "Rizespor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 3,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 3,
+   "Bek": 2,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Orta Saha (Defansif)",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "1591 dk, gol/asist yok, 7 sarı kart; iş gücü orta saha, pas verisi yok."
+ },
+ {
+  "oyuncu": "H. Aliqulov",
+  "takim": "Rizespor",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 3,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 5,
+   "Stoper": 3
+  },
+  "onerilen_pozisyon": "Bek",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "2644 dk (tam sezon) 3 gol 1 asist, %41 pas isabeti (nadir veri); hücuma katılan bek."
+ },
+ {
+  "oyuncu": "M. Buljubašić",
+  "takim": "Rizespor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 2,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Orta Saha (Defansif)",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "387 dakika, sınırlı örneklem."
+ },
+ {
+  "oyuncu": "M. Minchev",
+  "takim": "Rizespor",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 2,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "153 dakika, veri yetersiz."
+ },
+ {
+  "oyuncu": "M. Pala",
+  "takim": "Rizespor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 6,
+   "Orta Saha (Oyun Kurucu)": 3,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 3,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": true,
+  "not": "1832 dk'da 1 asist, çok yüksek dribling (29/51), 7 sarı kart; kanat hareketliliği net."
+ },
+ {
+  "oyuncu": "R. Ghezzal",
+  "takim": "Rizespor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 3,
+   "Kanat": 6,
+   "Orta Saha (Oyun Kurucu)": 3,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 2,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": true,
+  "not": "1463 dk'da 3 gol 2 asist, iyi dribling (15/36) ama 5 sarı+1 kırmızı; klasik kanat/hücumcu orta saha, deneyimli profil."
+ },
+ {
+  "oyuncu": "S. Akaydin",
+  "takim": "Rizespor",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 2,
+   "Stoper": 2
+  },
+  "onerilen_pozisyon": "Bek",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "374 dakika, sınırlı örneklem."
+ },
+ {
+  "oyuncu": "V. Jurečka",
+  "takim": "Rizespor",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 3,
+   "Kanat": 3,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Forvet",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "762 dk'da 1 gol 1 asist, sınırlı örneklem."
+ },
+ {
+  "oyuncu": "İ. Pehlivan",
+  "takim": "Rizespor",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 2,
+   "Stoper": 2
+  },
+  "onerilen_pozisyon": "Bek",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "340 dakika, sınırlı örneklem."
+ },
+ {
+  "oyuncu": "A. Muja",
+  "takim": "Samsunspor",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Forvet",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "120 dakika, veri yetersiz."
+ },
+ {
+  "oyuncu": "Ali Tarkan",
+  "takim": "Samsunspor",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Stoper",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "1 dakika, veri yok."
+ },
+ {
+  "oyuncu": "B. Çetin",
+  "takim": "Samsunspor",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Stoper",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "110 dakika, veri yok."
+ },
+ {
+  "oyuncu": "F. Tait",
+  "takim": "Samsunspor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Orta Saha (Oyun Kurucu)",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "183 dakika, veri yok."
+ },
+ {
+  "oyuncu": "G. Laura",
+  "takim": "Samsunspor",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 3,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "297 dk'da 1 asist, iyi dribling (7/16); sınırlı örneklem."
+ },
+ {
+  "oyuncu": "H. Tan",
+  "takim": "Samsunspor",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Stoper",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "1 dakika, veri yok."
+ },
+ {
+  "oyuncu": "M. Mouandilmadji",
+  "takim": "Samsunspor",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 8,
+   "Kanat": 6,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Forvet",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "2487 dk'da 10 gol 4 asist, çok üretken klasik santrfor, çift forvette güçlü referans."
+ },
+ {
+  "oyuncu": "M. Özbaskıcı",
+  "takim": "Samsunspor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Orta Saha (Oyun Kurucu)",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "102 dakika, veri yok."
+ },
+ {
+  "oyuncu": "Nanu",
+  "takim": "Samsunspor",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Stoper",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "120 dakika, veri yok."
+ },
+ {
+  "oyuncu": "O. Ntcham",
+  "takim": "Samsunspor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Orta Saha (Oyun Kurucu)",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "20 dakika, veri yok."
+ },
+ {
+  "oyuncu": "S. Aydoğdu",
+  "takim": "Samsunspor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 6,
+   "Kanat": 4,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 2,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Forvet",
+  "pozisyon_uyumsuzlugu": true,
+  "not": "685 dk'da 8 gol, çok yüksek gol oranı (kısa sürede); orta saha etiketine rağmen tipik santrfor katkısı."
+ },
+ {
+  "oyuncu": "S. Gönül",
+  "takim": "Samsunspor",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 2,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 2,
+   "Stoper": 2
+  },
+  "onerilen_pozisyon": "Bek",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "508 dakika, sınırlı örneklem."
+ },
+ {
+  "oyuncu": "Y. Çift",
+  "takim": "Samsunspor",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 2,
+   "Stoper": 2
+  },
+  "onerilen_pozisyon": "Bek",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "940 dakika, gol/asist yok, düşük kart; sınırlı veri."
+ },
+ {
+  "oyuncu": "A. Okumuş",
+  "takim": "Sivasspor",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 2,
+   "Stoper": 2
+  },
+  "onerilen_pozisyon": "Bek",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "369 dakika, sınırlı örneklem."
+ },
+ {
+  "oyuncu": "A. Pritchard",
+  "takim": "Sivasspor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 6,
+   "Orta Saha (Oyun Kurucu)": 4,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 2,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": true,
+  "not": "1078 dk'da 4 asist, iyi dribling (11/23); yaratıcı kanat oyuncusu profili."
+ },
+ {
+  "oyuncu": "A. Turg&apos;unboyev",
+  "takim": "Sivasspor",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 5,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 2,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "1180 dk'da 3 asist, orta dribling; forvet/kanat aynı hücum bloğu."
+ },
+ {
+  "oyuncu": "C. Charisis",
+  "takim": "Sivasspor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 6,
+   "Orta Saha (Oyun Kurucu)": 3,
+   "Orta Saha (Defansif)": 3,
+   "Bek": 3,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": true,
+  "not": "2746 dk (tam sezon) 1 gol 1 asist, çok yüksek dribling (26/42) ama 8 sarı kart; net kanat profili."
+ },
+ {
+  "oyuncu": "E. Bekiroğlu",
+  "takim": "Sivasspor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 3,
+   "Kanat": 6,
+   "Orta Saha (Oyun Kurucu)": 3,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 2,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": true,
+  "not": "987 dk'da 2 gol 3 asist, iyi verim oranı, düşük kart; kanat/ofansif orta saha profili."
+ },
+ {
+  "oyuncu": "Emirhan Başyiğit",
+  "takim": "Sivasspor",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 2
+  },
+  "onerilen_pozisyon": "Stoper",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "568 dakika, sınırlı örneklem."
+ },
+ {
+  "oyuncu": "Garry Rodrigues",
+  "takim": "Sivasspor",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 4,
+   "Kanat": 8,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 2,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "1743 dk'da 4 gol 3 asist, iyi dribling (20/38); deneyimli klasik kanat, forvet ile aynı hücum bloğu."
+ },
+ {
+  "oyuncu": "J. Biegański",
+  "takim": "Sivasspor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 2,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Orta Saha (Defansif)",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "368 dakika, sınırlı örneklem."
+ },
+ {
+  "oyuncu": "M. Kaya",
+  "takim": "Sivasspor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Orta Saha (Oyun Kurucu)",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "2 dakika, veri yok."
+ },
+ {
+  "oyuncu": "M. Paluli",
+  "takim": "Sivasspor",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 6,
+   "Orta Saha (Oyun Kurucu)": 3,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 8,
+   "Stoper": 2
+  },
+  "onerilen_pozisyon": "Bek",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "2648 dk'da 1 gol 4 asist, çok yüksek dribling (30/57); ligin en üretken beklerinden."
+ },
+ {
+  "oyuncu": "Mehmet Talha Şeker",
+  "takim": "Sivasspor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Orta Saha (Oyun Kurucu)",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "8 dakika, veri yok."
+ },
+ {
+  "oyuncu": "N. Sonko-Sundberg",
+  "takim": "Sivasspor",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 2,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 3,
+   "Stoper": 4
+  },
+  "onerilen_pozisyon": "Stoper",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "2191 dk'da 2 gol 1 asist, orta kart (6); dengeli stoper."
+ },
+ {
+  "oyuncu": "Oguzhan Aksoy",
+  "takim": "Sivasspor",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Forvet",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "49 dakika, veri yok."
+ },
+ {
+  "oyuncu": "Q. Menig",
+  "takim": "Sivasspor",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 3,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "260 dk'da 2 gol, sınırlı örneklem, iyi verim."
+ },
+ {
+  "oyuncu": "S. Moutoussamy",
+  "takim": "Sivasspor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 3,
+   "Orta Saha (Oyun Kurucu)": 3,
+   "Orta Saha (Defansif)": 4,
+   "Bek": 2,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Orta Saha (Defansif)",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "2340 dk'da 2 asist, iyi dribling (17/32), düşük kart (3); disiplinli, güvenilen box-to-box, pas verisi yok."
+ },
+ {
+  "oyuncu": "T. Böke",
+  "takim": "Sivasspor",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 4,
+   "Kanat": 4,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Forvet",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "959 dk'da 4 gol 1 asist, iyi gol oranı; klasik santrfor katkısı."
+ },
+ {
+  "oyuncu": "T. Ciğerci",
+  "takim": "Sivasspor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 2,
+   "Orta Saha (Oyun Kurucu)": 3,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Orta Saha (Oyun Kurucu)",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "884 dk'da %44 pas isabeti (nadir veri); teknik orta saha profiline uygun."
+ },
+ {
+  "oyuncu": "U. Radaković",
+  "takim": "Sivasspor",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 2,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 3,
+   "Stoper": 4
+  },
+  "onerilen_pozisyon": "Stoper",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "2362 dk'da 4 gol ama 3 sarı+4 kırmızı çok yüksek disiplin sorunu; set-piece tehdidi olan stoper."
+ },
+ {
+  "oyuncu": "V. Simić",
+  "takim": "Sivasspor",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 3,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "623 dk'da 1 gol, sınırlı örneklem."
+ },
+ {
+  "oyuncu": "Z. Erdal",
+  "takim": "Sivasspor",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 2
+  },
+  "onerilen_pozisyon": "Stoper",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "407 dk, 5 sarı kart; sınırlı örneklem."
+ },
+ {
+  "oyuncu": "Ö. Yiğiter",
+  "takim": "Sivasspor",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Stoper",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "26 dakika, veri yok."
+ },
+ {
+  "oyuncu": "B. BaÅkan",
+  "takim": "Trabzonspor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Orta Saha (Oyun Kurucu)",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "25 dakika, veri yok."
+ },
+ {
+  "oyuncu": "C. Çanak",
+  "takim": "Trabzonspor",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 5,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 2,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "843 dk'da 1 asist, iyi dribling (12/28); forvet/kanat aynı hücum bloğu."
+ },
+ {
+  "oyuncu": "D. Drăguş",
+  "takim": "Trabzonspor",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 4,
+   "Kanat": 7,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "927 dk'da 2 gol 1 asist, çok yüksek dribling (30/56); forvet/kanat aynı hücum bloğu, geniş oynayan hücumcu."
+ },
+ {
+  "oyuncu": "Felipe Augusto",
+  "takim": "Trabzonspor",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 3,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Forvet",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "469 dk'da 2 gol, sınırlı örneklem."
+ },
+ {
+  "oyuncu": "K. Olaigbe",
+  "takim": "Trabzonspor",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 3,
+   "Kanat": 4,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Forvet",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "247 dk'da 3 gol, kısa sürede yüksek verim, sınırlı örneklem."
+ },
+ {
+  "oyuncu": "M. Eskihellaç",
+  "takim": "Trabzonspor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 6,
+   "Orta Saha (Oyun Kurucu)": 3,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 2,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": true,
+  "not": "1262 dk'da 1 asist, çok yüksek dribling (32/64); kanat profili net."
+ },
+ {
+  "oyuncu": "O. Yokuşlu",
+  "takim": "Trabzonspor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 2,
+   "Kanat": 4,
+   "Orta Saha (Oyun Kurucu)": 3,
+   "Orta Saha (Defansif)": 3,
+   "Bek": 2,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Orta Saha (Defansif)",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "1658 dk'da 1 gol 1 asist, iyi dribling (15/22), 6 sarı kart; box-to-box profil, pas verisi yok."
+ },
+ {
+  "oyuncu": "O. Zubkov",
+  "takim": "Trabzonspor",
+  "mevcut_pozisyon": "Forvet",
+  "skorlar": {
+   "Forvet": 5,
+   "Kanat": 7,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 2,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "946 dk'da 6 gol 3 asist, iyi dribling; forvet/kanat aynı hücum bloğu, güçlü verim oranı."
+ },
+ {
+  "oyuncu": "S. Savić",
+  "takim": "Trabzonspor",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 2,
+   "Stoper": 4
+  },
+  "onerilen_pozisyon": "Stoper",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "841 dk'da %41 pas isabeti (nadir veri), düşük kart (3); disiplinli stoper."
+ },
+ {
+  "oyuncu": "T. İnce",
+  "takim": "Trabzonspor",
+  "mevcut_pozisyon": "Defans (Bek/Stoper)",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 1,
+   "Orta Saha (Oyun Kurucu)": 1,
+   "Orta Saha (Defansif)": 1,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Stoper",
+  "pozisyon_uyumsuzlugu": false,
+  "not": "11 dakika, veri yok."
+ },
+ {
+  "oyuncu": "T. Jabol-Folcarelli",
+  "takim": "Trabzonspor",
+  "mevcut_pozisyon": "Orta Saha",
+  "skorlar": {
+   "Forvet": 1,
+   "Kanat": 3,
+   "Orta Saha (Oyun Kurucu)": 2,
+   "Orta Saha (Defansif)": 2,
+   "Bek": 1,
+   "Stoper": 1
+  },
+  "onerilen_pozisyon": "Kanat",
+  "pozisyon_uyumsuzlugu": true,
+  "not": "351 dk, gol/asist yok ama dribling (7/14) iyi; sınırlı örneklem."
+ }
+]
